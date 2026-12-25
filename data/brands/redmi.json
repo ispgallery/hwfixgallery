@@ -1,0 +1,212 @@
+{
+  "brand": {
+    "id": "redmi",
+    "name": "Redmi",
+    "models": [
+      {
+        "id": "redmi-note-11",
+        "name": "Redmi Note 11",
+        "codes": [
+          "2201117TY",
+          "2201117TG"
+        ],
+        "issues": [
+          "not-charging",
+          "wifi-bt",
+          "network"
+        ],
+        "solutions": [
+          "note11-fake-charging",
+          "note11-wifi"
+        ]
+      },
+      {
+        "id": "redmi-note-11s",
+        "name": "Redmi Note 11S",
+        "codes": [
+          "2201117SG"
+        ],
+        "issues": [
+          "no-display"
+        ],
+        "solutions": [
+          "note11s-no-display"
+        ]
+      },
+      {
+        "id": "redmi-9",
+        "name": "Redmi 9",
+        "codes": [
+          "M2004J19G"
+        ],
+        "issues": [
+          "touch"
+        ],
+        "solutions": [
+          "redmi9-touch"
+        ]
+      }
+    ]
+  },
+  "solutions": [
+    {
+      "id": "note11-fake-charging",
+      "title": "Redmi Note 11 fake charging — charger IC",
+      "issue": "not-charging",
+      "verified": true,
+      "summary": "Charging icon shows, battery percentage falls, charger IC runs warm.",
+      "models": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11",
+          "n": "Redmi Note 11"
+        }
+      ],
+      "steps": [
+        "Confirm VBUS reaches the charger.",
+        "Check the SW pin diode reading.",
+        "Replace the charging IC from a matching donor."
+      ],
+      "traps": [
+        "A worn USB-C port can fake the same symptom."
+      ],
+      "components": [
+        "u-chg-note11"
+      ],
+      "donors": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11s",
+          "n": "Redmi Note 11S",
+          "note": "Match the charger marking"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/note11-charger.svg",
+          "caption": "Note 11 charging IC",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "bench",
+        "label": "Starter bench note",
+        "url": "",
+        "date": "2026-11-11"
+      }
+    },
+    {
+      "id": "note11-wifi",
+      "title": "Redmi Note 11 Wi-Fi greyed out — PA capacitor",
+      "issue": "wifi-bt",
+      "verified": false,
+      "summary": "Wi-Fi toggle will not stay on. Bluetooth still works.",
+      "models": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11",
+          "n": "Redmi Note 11"
+        }
+      ],
+      "steps": [
+        "Check WLAN_PA for a short.",
+        "Replace the shorted 1 µF cap.",
+        "Retest Wi-Fi scan."
+      ],
+      "traps": [
+        "A software toggle lock is different — confirm the rail first."
+      ],
+      "components": [
+        "c-wifi-note11"
+      ],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/note11-wifi.svg",
+          "caption": "Wi-Fi PA supply",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "reel",
+        "label": "TikTok reel (starter example)",
+        "url": "https://www.tiktok.com/@example/video/0000000000000000003",
+        "date": "2026-09-02"
+      }
+    },
+    {
+      "id": "note11s-no-display",
+      "title": "Redmi Note 11S no display — panel adaptation",
+      "issue": "no-display",
+      "verified": false,
+      "summary": "After a panel swap from Note 11 the screen stays black.",
+      "models": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11s",
+          "n": "Redmi Note 11S"
+        }
+      ],
+      "steps": [
+        "Confirm the replacement is a Note 11S panel.",
+        "Check the fingerprint flex.",
+        "Do not treat Note 11 AMOLED as a drop-in."
+      ],
+      "traps": [
+        "Note 11 and Note 11S panels are adaptation-only on these notes."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/note11s-panel.svg",
+          "caption": "Note 11S panel connector",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "reel",
+        "label": "TikTok reel (starter example)",
+        "url": "https://www.tiktok.com/@example/video/0000000000000000004",
+        "date": "2026-08-22"
+      }
+    },
+    {
+      "id": "redmi9-touch",
+      "title": "Redmi 9 ghost touch — digitizer ground",
+      "issue": "touch",
+      "verified": true,
+      "summary": "Ghost taps after a frame bend. Digitizer ground tab was lifted.",
+      "models": [
+        {
+          "b": "redmi",
+          "m": "redmi-9",
+          "n": "Redmi 9"
+        }
+      ],
+      "steps": [
+        "Disconnect the battery.",
+        "Reseat the digitizer ground tab.",
+        "Test before closing the frame."
+      ],
+      "traps": [
+        "A cheap aftermarket digitizer can ghost even when grounded."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/redmi9-touch.svg",
+          "caption": "Digitizer ground tab",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "bench",
+        "label": "Starter bench note",
+        "url": "",
+        "date": "2026-06-19"
+      }
+    }
+  ]
+}

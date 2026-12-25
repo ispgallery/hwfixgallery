@@ -1,0 +1,242 @@
+{
+  "kinds": [
+    {
+      "id": "capacitor",
+      "name": "Capacitors"
+    },
+    {
+      "id": "diode",
+      "name": "Diodes"
+    },
+    {
+      "id": "coil",
+      "name": "Coils"
+    },
+    {
+      "id": "resistor",
+      "name": "Resistors"
+    },
+    {
+      "id": "filter",
+      "name": "Filters"
+    },
+    {
+      "id": "ic",
+      "name": "ICs"
+    }
+  ],
+  "components": [
+    {
+      "id": "l3201-a12",
+      "kind": "coil",
+      "name": "L3201 backlight boost coil",
+      "value": "4.7 µH",
+      "package": "2016",
+      "rail": "VLED / backlight boost",
+      "diode": "0.45–0.52 V to GND on the switch node",
+      "symptoms": [
+        "no-backlight"
+      ],
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "donors": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "note": "Same 4.7 µH footprint on the starter notes"
+        }
+      ],
+      "notes": "Open coil is a common no-backlight cause when the panel lights under a torch."
+    },
+    {
+      "id": "d3201-a12",
+      "kind": "diode",
+      "name": "D3201 backlight catch diode",
+      "value": "Schottky",
+      "package": "SOD-123",
+      "rail": "VLED",
+      "diode": "0.28–0.35 V forward, OL reverse",
+      "symptoms": [
+        "no-backlight"
+      ],
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "donors": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "note": "Match the marking, not just the package"
+        }
+      ],
+      "notes": "A shorted catch diode pulls the boost rail down."
+    },
+    {
+      "id": "c-vbat-a12",
+      "kind": "capacitor",
+      "name": "VBAT input capacitor",
+      "value": "10 µF 10 V",
+      "package": "0603",
+      "rail": "VBAT",
+      "diode": "0.400–0.500 V to GND on a healthy board",
+      "symptoms": [
+        "dead-short",
+        "not-charging"
+      ],
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "donors": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "note": "Same value, confirm voltage rating"
+        }
+      ],
+      "notes": "A shorted VBAT cap shows high current as soon as the battery is connected."
+    },
+    {
+      "id": "r-chg-id-a12",
+      "kind": "resistor",
+      "name": "Charge-path ID resistor",
+      "value": "10 kΩ",
+      "package": "0201",
+      "rail": "USB ID / CC",
+      "diode": "Not a diode-mode point — measure resistance",
+      "symptoms": [
+        "not-charging"
+      ],
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "donors": [],
+      "notes": "Missing ID resistor can look like fake charging."
+    },
+    {
+      "id": "fl-usb-a12",
+      "kind": "filter",
+      "name": "USB data EMI filter",
+      "value": "Common-mode filter",
+      "package": "0504",
+      "rail": "USB D+ / D−",
+      "diode": "0.500–0.650 V on D+ and D−",
+      "symptoms": [
+        "not-charging",
+        "audio-mic"
+      ],
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "donors": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "note": "Only if the pinout matches"
+        }
+      ],
+      "notes": "A cracked filter can kill charging data handshake."
+    },
+    {
+      "id": "u-chg-note11",
+      "kind": "ic",
+      "name": "Note 11 charging IC",
+      "value": "BQ-class charger",
+      "package": "QFN",
+      "rail": "VBUS / VBAT",
+      "diode": "VBUS 0.4–0.5 V, SW pin ~0.3 V",
+      "symptoms": [
+        "not-charging"
+      ],
+      "models": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11",
+          "n": "Redmi Note 11"
+        }
+      ],
+      "donors": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11s",
+          "n": "Redmi Note 11S",
+          "note": "Confirm the charger marking before a swap"
+        }
+      ],
+      "notes": "Fake charging with a warm IC often means the charger is not switching."
+    },
+    {
+      "id": "u-bl-iphone13",
+      "kind": "ic",
+      "name": "iPhone 13 display power IC",
+      "value": "Display PMU",
+      "package": "BGA",
+      "rail": "PP_DISPLAY",
+      "diode": "Follow the boardview; do not guess BGA diode values",
+      "symptoms": [
+        "no-display"
+      ],
+      "models": [
+        {
+          "b": "apple",
+          "m": "iphone-13",
+          "n": "iPhone 13"
+        }
+      ],
+      "donors": [],
+      "notes": "Starter note only. Confirm rails on a known-good board."
+    },
+    {
+      "id": "c-wifi-note11",
+      "kind": "capacitor",
+      "name": "Wi-Fi PA supply capacitor",
+      "value": "1 µF",
+      "package": "0201",
+      "rail": "WLAN_PA",
+      "diode": "0.35–0.45 V",
+      "symptoms": [
+        "wifi-bt"
+      ],
+      "models": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11",
+          "n": "Redmi Note 11"
+        }
+      ],
+      "donors": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11s",
+          "n": "Redmi Note 11S",
+          "note": "Same value on the starter notes"
+        }
+      ],
+      "notes": "A shorted PA cap can disable Wi-Fi while Bluetooth still toggles."
+    }
+  ]
+}

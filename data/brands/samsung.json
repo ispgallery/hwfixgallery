@@ -1,0 +1,332 @@
+{
+  "brand": {
+    "id": "samsung",
+    "name": "Samsung",
+    "models": [
+      {
+        "id": "galaxy-a12",
+        "name": "Galaxy A12",
+        "codes": [
+          "SM-A125F",
+          "SM-A125M",
+          "SM-A127F"
+        ],
+        "issues": [
+          "no-backlight",
+          "not-charging",
+          "dead-short",
+          "touch"
+        ],
+        "solutions": [
+          "a12-no-backlight-l3201",
+          "a12-not-charging-subboard",
+          "a12-dead-vbat"
+        ]
+      },
+      {
+        "id": "galaxy-a13",
+        "name": "Galaxy A13",
+        "codes": [
+          "SM-A135F",
+          "SM-A135M"
+        ],
+        "issues": [
+          "no-backlight",
+          "not-charging"
+        ],
+        "solutions": [
+          "a13-no-backlight-donor"
+        ]
+      },
+      {
+        "id": "galaxy-a32",
+        "name": "Galaxy A32",
+        "codes": [
+          "SM-A325F"
+        ],
+        "issues": [
+          "no-display",
+          "touch"
+        ],
+        "solutions": [
+          "a32-no-display"
+        ]
+      },
+      {
+        "id": "galaxy-a51",
+        "name": "Galaxy A51",
+        "codes": [
+          "SM-A515F"
+        ],
+        "issues": [
+          "audio-mic",
+          "camera"
+        ],
+        "solutions": [
+          "a51-no-mic"
+        ]
+      }
+    ]
+  },
+  "solutions": [
+    {
+      "id": "a12-no-backlight-l3201",
+      "title": "Galaxy A12 no backlight — replace L3201",
+      "issue": "no-backlight",
+      "verified": true,
+      "summary": "Panel image is visible with a torch. Boost coil L3201 is open.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "steps": [
+        "Confirm the image is present with a torch and that the panel connector is seated.",
+        "Measure L3201: a healthy coil is near 0 Ω. OL means replace it.",
+        "Pull a matching 4.7 µH coil from a donor A13 if needed, then recheck VLED."
+      ],
+      "traps": [
+        "Do not raise the supply voltage to force the backlight on.",
+        "A shorted D3201 can mimic an open coil."
+      ],
+      "components": [
+        "l3201-a12",
+        "d3201-a12"
+      ],
+      "donors": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "note": "Same coil footprint on the starter notes"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/a12-l3201.svg",
+          "caption": "L3201 location",
+          "source": "Starter diagram"
+        },
+        {
+          "src": "photos/a12-backlight-rail.svg",
+          "caption": "Backlight boost rail",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "bench",
+        "label": "Starter bench note",
+        "url": "",
+        "date": "2026-11-02"
+      }
+    },
+    {
+      "id": "a12-not-charging-subboard",
+      "title": "Galaxy A12 not charging — USB-C sub-board",
+      "issue": "not-charging",
+      "verified": false,
+      "summary": "No charge current. Sub-board flex is torn at the hinge.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "steps": [
+        "Inspect the USB-C port and the sub-board flex for a tear.",
+        "Swap a known-good A12 sub-board. A13 needs the later flex revision.",
+        "Confirm 5 V on VBUS and a rising battery voltage."
+      ],
+      "traps": [
+        "A dirty port can look like a dead charger IC."
+      ],
+      "components": [
+        "fl-usb-a12",
+        "r-chg-id-a12"
+      ],
+      "donors": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12",
+          "note": "Use another A12 sub-board, not A32"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/a12-subboard.svg",
+          "caption": "Charging sub-board",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "reel",
+        "label": "TikTok reel (starter example)",
+        "url": "https://www.tiktok.com/@example/video/0000000000000000000",
+        "date": "2026-10-18"
+      }
+    },
+    {
+      "id": "a12-dead-vbat",
+      "title": "Galaxy A12 dead — shorted VBAT capacitor",
+      "issue": "dead-short",
+      "verified": true,
+      "summary": "PSU shows high current as soon as VBAT is applied.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "steps": [
+        "Limit the PSU to 1 A and watch the current.",
+        "Freeze-spray or meter the VBAT capacitors.",
+        "Replace the shorted 10 µF cap and recheck the rail."
+      ],
+      "traps": [
+        "Do not inject voltage into a hard short without a current limit."
+      ],
+      "components": [
+        "c-vbat-a12"
+      ],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/a12-vbat.svg",
+          "caption": "VBAT capacitor bank",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "bench",
+        "label": "Starter bench note",
+        "url": "",
+        "date": "2026-09-21"
+      }
+    },
+    {
+      "id": "a13-no-backlight-donor",
+      "title": "Galaxy A13 no backlight — donor L3201 from A12",
+      "issue": "no-backlight",
+      "verified": false,
+      "summary": "Same open-coil pattern as A12 on the starter notes.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13"
+        }
+      ],
+      "steps": [
+        "Torch-test the panel.",
+        "Swap L3201 from a donor A12.",
+        "Confirm backlight at mid brightness."
+      ],
+      "traps": [
+        "A13 frames crack easily around the earpiece."
+      ],
+      "components": [
+        "l3201-a12"
+      ],
+      "donors": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12",
+          "note": "Coil only; do not swap the whole A12 board"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/a13-l3201.svg",
+          "caption": "A13 backlight coil",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "reel",
+        "label": "TikTok reel (starter example)",
+        "url": "https://www.tiktok.com/@example/video/0000000000000000001",
+        "date": "2026-10-30"
+      }
+    },
+    {
+      "id": "a32-no-display",
+      "title": "Galaxy A32 no display — reseat the LCD FPC",
+      "issue": "no-display",
+      "verified": true,
+      "summary": "Blank panel after a drop. FPC latch was open.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a32",
+          "n": "Galaxy A32"
+        }
+      ],
+      "steps": [
+        "Disconnect the battery.",
+        "Reseat the LCD FPC and lock the latch.",
+        "Test before bonding the frame."
+      ],
+      "traps": [
+        "Forcing the latch cracks the connector."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/a32-fpc.svg",
+          "caption": "LCD FPC latch",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "bench",
+        "label": "Starter bench note",
+        "url": "",
+        "date": "2026-08-14"
+      }
+    },
+    {
+      "id": "a51-no-mic",
+      "title": "Galaxy A51 no mic — sub-board mic mesh",
+      "issue": "audio-mic",
+      "verified": false,
+      "summary": "Caller cannot hear audio. Mic mesh packed with debris.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a51",
+          "n": "Galaxy A51"
+        }
+      ],
+      "steps": [
+        "Test with a voice memo.",
+        "Clean or replace the sub-board mic.",
+        "Retest in a call."
+      ],
+      "traps": [
+        "The A51 sub-board mic is easy to confuse with the USB filter."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/a51-mic.svg",
+          "caption": "Sub-board microphone",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "reel",
+        "label": "TikTok reel (starter example)",
+        "url": "https://www.tiktok.com/@example/video/0000000000000000002",
+        "date": "2026-07-09"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "background_color": "#090a09",
+  "description": "Hardware repair, part compatibility, and board-component bench reference for phone technicians.",
+  "display": "standalone",
+  "icons": [
+    { "sizes": "192x192", "src": "assets/icon-192.png", "type": "image/png" },
+    { "sizes": "512x512", "src": "assets/icon-512.png", "type": "image/png" },
+    { "purpose": "maskable", "sizes": "512x512", "src": "assets/icon-maskable-512.png", "type": "image/png" }
+  ],
+  "id": "./",
+  "lang": "en",
+  "name": "HW Fix Gallery — Hardware Repair Reference",
+  "scope": "./",
+  "short_name": "HW Fix",
+  "start_url": "./#/",
+  "theme_color": "#090a09"
+}

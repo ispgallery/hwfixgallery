@@ -1,0 +1,93 @@
+{
+  "issues": [
+    {
+      "id": "no-backlight",
+      "name": "No Backlight",
+      "aliases": [
+        "backlight",
+        "no light",
+        "dark screen lit"
+      ],
+      "summary": "Image is present under a torch, but the panel stays dark."
+    },
+    {
+      "id": "no-display",
+      "name": "No Display / LCD",
+      "aliases": [
+        "no lcd",
+        "blank display",
+        "black screen"
+      ],
+      "summary": "No image on the panel, with or without backlight."
+    },
+    {
+      "id": "not-charging",
+      "name": "Not Charging / Fake Charging",
+      "aliases": [
+        "fake charging",
+        "no charge",
+        "charging ic"
+      ],
+      "summary": "No charge current, or a charging icon with a falling battery."
+    },
+    {
+      "id": "dead-short",
+      "name": "Dead / Short",
+      "aliases": [
+        "dead phone",
+        "short",
+        "no power"
+      ],
+      "summary": "No boot, high current on the PSU, or a shorted rail."
+    },
+    {
+      "id": "touch",
+      "name": "Touch",
+      "aliases": [
+        "touchscreen",
+        "digitizer",
+        "ghost touch"
+      ],
+      "summary": "Touch is dead, intermittent, or ghosting."
+    },
+    {
+      "id": "audio-mic",
+      "name": "Audio / Mic",
+      "aliases": [
+        "no sound",
+        "mic",
+        "earpiece"
+      ],
+      "summary": "Earpiece, speaker, or microphone faults."
+    },
+    {
+      "id": "network",
+      "name": "Network / Baseband",
+      "aliases": [
+        "no service",
+        "baseband",
+        "imei"
+      ],
+      "summary": "No signal, searching, or baseband unknown."
+    },
+    {
+      "id": "camera",
+      "name": "Camera",
+      "aliases": [
+        "camera fail",
+        "rear camera"
+      ],
+      "summary": "Camera will not open, or the image is black."
+    },
+    {
+      "id": "wifi-bt",
+      "name": "Wi-Fi / BT",
+      "aliases": [
+        "wifi",
+        "bluetooth",
+        "wlan"
+      ],
+      "summary": "Wi-Fi or Bluetooth will not enable or stay connected."
+    }
+  ]
+}

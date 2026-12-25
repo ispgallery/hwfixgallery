@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#090a09"/>
+  <rect x="48" y="48" width="704" height="504" rx="18" fill="#102016" stroke="#2f342f" stroke-width="3"/>
+  <path d="M120 180 H680" stroke="#2f6b38" stroke-width="3"/><path d="M180 180 V420" stroke="#2f6b38" stroke-width="3"/><path d="M420 180 V460" stroke="#2f6b38" stroke-width="3"/><path d="M560 180 V400" stroke="#2f6b38" stroke-width="3"/>
+  <rect x="280" y="240" width="180" height="60" rx="6" fill="#16351c" stroke="#4fe34e" stroke-width="2"/><text x="370.0" y="275.0" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" fill="#eef2ee">PORT</text>
+  <text x="400" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#eef2ee">iPhone 12</text>
+  <text x="400" y="122" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#a9b1a9">Lightning port</text>
+  <text x="400" y="530" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#8b938b">Starter diagram — replace with a bench photo</text>
+</svg>

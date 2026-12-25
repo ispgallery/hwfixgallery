@@ -1,0 +1,42 @@
+{
+  "starter": true,
+  "brands": [
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "models": 4,
+      "solutions": 6
+    },
+    {
+      "id": "redmi",
+      "name": "Redmi",
+      "models": 3,
+      "solutions": 4
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "models": 3,
+      "solutions": 4
+    }
+  ],
+  "solutions": {
+    "a12-no-backlight-l3201": "samsung",
+    "a12-not-charging-subboard": "samsung",
+    "a12-dead-vbat": "samsung",
+    "a13-no-backlight-donor": "samsung",
+    "a32-no-display": "samsung",
+    "a51-no-mic": "samsung",
+    "note11-fake-charging": "redmi",
+    "note11-wifi": "redmi",
+    "note11s-no-display": "redmi",
+    "redmi9-touch": "redmi",
+    "iphone13-no-display": "apple",
+    "iphone13-camera": "apple",
+    "iphone13mini-panel": "apple",
+    "iphone12-charge": "apple"
+  },
+  "issues": 9,
+  "compat": 6,
+  "components": 8
+}

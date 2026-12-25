@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#090a09" />
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+    <link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <title>HW Fix Gallery</title>
+    <script>
+      /* Home renders its search in the page hero, not the header. Mark the
+         home route before first paint so the header never flashes a field.
+         A brand or model URL also starts its brand file now, in parallel
+         with the shell, so the page is not stuck behind the catalogue. */
+      (function () {
+        var h = location.hash;
+        if (!h || h === "#" || h === "#/") document.documentElement.classList.add("is-home");
+        var p = (h || "").replace(/^#\/?/, "").split("/").filter(Boolean);
+        if (p[0] === "b" && /^[a-z0-9-]+$/.test(p[1] || "")) {
+          window.__brandPrefetch = {
+            id: p[1],
+            p: fetch("data/brands/" + p[1] + ".json").then(function (r) {
+              if (!r.ok) throw new Error("HTTP " + r.status);
+              return r.json();
+            })
+          };
+        }
+        window.__corePrefetch = Promise.all([
+          fetch("data/index.json").then(function (r) { return r.ok ? r.json() : null; }),
+          fetch("data/issues.json").then(function (r) { return r.ok ? r.json() : null; }),
+          fetch("data/compat.json").then(function (r) { return r.ok ? r.json() : null; }),
+          fetch("data/components.json").then(function (r) { return r.ok ? r.json() : null; })
+        ]);
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#view">Skip to content</a>
+    <header class="hdr">
+      <div class="wrap hdr-in">
+        <a class="mark" href="#/" aria-label="HW Fix Gallery home">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#4fe34e"/><path d="M9 20.5 20.5 9l2.5 2.5L11.5 23z" fill="#04210a"/><path d="M18.2 8.2 23.8 13.8" stroke="#04210a" stroke-width="2.2" stroke-linecap="round"/><circle cx="11.2" cy="21.2" r="2.1" fill="#04210a"/></svg>
+          <span class="mark-text">HW Fix Gallery</span>
+        </a>
+        <div class="hdr-search" id="hdrSearch">
+          <div class="search" id="searchWrap">
+            <label class="field" id="searchField">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="searchInput" placeholder="Model, code, issue, part, or component" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search models, codes, issues, parts, and components" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="searchResults" />
+              <button type="button" class="field-clear" id="searchClear" aria-label="Clear search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+            </label>
+            <div class="results" id="searchResults" role="listbox" aria-label="Matching results" hidden></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="view" tabindex="-1"><div aria-hidden="true"><span class="skel skel-head"></span><span class="skel skel-title"></span><span class="skel skel-sub"></span><div class="skel-rows"><span class="skel skel-row"></span><span class="skel skel-row"></span><span class="skel skel-row"></span><span class="skel skel-row"></span><span class="skel skel-row"></span><span class="skel skel-row"></span></div></div></div>
+    </main>
+    <footer class="ftr">
+      <div class="wrap ftr-in">
+        <span class="ftr-legal"><span>Starter bench data — replace with verified fixes</span><span>Site code: MIT license</span></span>
+        <a href="https://github.com/ispgallery/hwfixgallery" target="_blank" rel="noopener">GitHub<svg class="i sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
+      </div>
+    </footer>
+
+    <div class="install" id="installHint" role="region" aria-label="Install app" hidden>
+      <p><b>Install HW Fix Gallery</b><span id="installText"></span></p>
+      <button type="button" class="btn" id="installGo" hidden>Install</button>
+      <button type="button" class="iconbtn" id="installX" aria-label="Dismiss"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+
+    <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+      <div class="lb-stage" id="lbStage"><div id="lbSpin" class="lb-spin" aria-hidden="true"></div></div>
+      <div class="lb-bar lb-top">
+        <span class="lb-count" id="lbCounter"></span>
+        <span class="lb-sp"></span>
+        <button type="button" class="lb-btn lb-zoom" id="lbZoomOut" aria-label="Zoom out"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button type="button" class="lb-btn lb-zoom" id="lbZoomIn" aria-label="Zoom in"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <a class="lb-btn" id="lbOpenFull" href="#" target="_blank" rel="noopener" aria-label="Open full-size image"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
+        <button type="button" class="lb-btn" id="lbEnhance" aria-pressed="false" aria-label="Enhance: brighter, higher contrast"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+        <button type="button" class="lb-btn" id="lbClose" aria-label="Close viewer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="lb-bar lb-bot">
+        <button type="button" class="lb-btn big" id="lbPrev" aria-label="Previous photo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        <div class="lb-cap"><b id="lbCaption"></b><span id="lbSource"></span></div>
+        <button type="button" class="lb-btn big" id="lbNext" aria-label="Next photo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+    </div>
+
+    <div id="offlineBar" class="offline" role="status" hidden>Offline — showing saved pages</div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

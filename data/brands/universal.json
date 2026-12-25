@@ -1,0 +1,226 @@
+{
+  "brand": {
+    "id": "universal",
+    "name": "Universal",
+    "models": [
+      {
+        "id": "display-folder",
+        "name": "Display Folder Models",
+        "codes": [],
+        "issues": [
+          "part-compat",
+          "no-display"
+        ],
+        "solutions": [
+          "mobile-display-folder-models"
+        ]
+      },
+      {
+        "id": "power-flex",
+        "name": "Power Flex Universal Series",
+        "codes": [],
+        "issues": [
+          "part-compat"
+        ],
+        "solutions": [
+          "power-flex-universal-series"
+        ]
+      },
+      {
+        "id": "sim-trays",
+        "name": "Universal SIM Trays",
+        "codes": [],
+        "issues": [
+          "part-compat"
+        ],
+        "solutions": [
+          "universal-sim-trays-compatible-models"
+        ]
+      },
+      {
+        "id": "capacitors-ics",
+        "name": "Capacitors and IC Names",
+        "codes": [],
+        "issues": [
+          "part-compat"
+        ],
+        "solutions": [
+          "mobile-phones-capacitors-and-ic-name"
+        ]
+      }
+    ]
+  },
+  "solutions": [
+    {
+      "id": "mobile-display-folder-models",
+      "title": "Mobile Display Folder Models (Oppo F19 Pro, Realme 11, Realme 3, Tecno Pop 9)",
+      "issue": "part-compat",
+      "verified": false,
+      "summary": "Universal display-folder chart: Oppo F19 Pro (28 models), Realme 11 (18), Realme 3 (26), Tecno Pop 9 (32).",
+      "models": [
+        {
+          "b": "universal",
+          "m": "display-folder",
+          "n": "Display Folder Models"
+        },
+        {
+          "b": "oppo",
+          "m": "f19-pro",
+          "n": "Oppo F19 Pro"
+        },
+        {
+          "b": "realme",
+          "m": "realme-11",
+          "n": "Realme 11"
+        },
+        {
+          "b": "realme",
+          "m": "realme-3",
+          "n": "Realme 3"
+        },
+        {
+          "b": "tecno",
+          "m": "pop-9",
+          "n": "Tecno Pop 9"
+        }
+      ],
+      "steps": [
+        "Oppo F19 Pro is the master for a 28-model folder, including Oppo Reno 8 Lite, A96, F19, F19 Pro, F19s, F21 Pro 5G, and several Realme 7 / 8 / Narzo / Q2 models.",
+        "Realme 11 is the master for 18 models, including Narzo 30A, C15, A16K, Oppo A16E, A35, A15, A15s, C12, Narzo 20, C25, C25s, A16e, A54s, Narzo 50A, A53s, A55s, and A56.",
+        "Realme 3 is the master for 26 models, including Realme 3i, 3 Pro, 5, 5i, 5s, 6, 6i, 7i, C1, C2, C3, C11, C12, C15, C20, and Narzo 10 / 20 / 30A / 50i / 50A.",
+        "Tecno Pop 9 is the master for 32 models, including Pop 9 5G, Spark 30C, Spark Go 1, Camon 16 / 17 / 20, Pova 3 / 5, and several Infinix Hot / Smart / Note models.",
+        "Match the master folder to the phone on the bench before ordering a universal LCD."
+      ],
+      "traps": [
+        "Folder charts are a starting list. Confirm the FPC and frame on the actual phone."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [],
+      "video": {
+        "src": "videos/mobile-display-folder-models.mp4",
+        "poster": "videos/mobile-display-folder-models.jpg",
+        "duration": "15s"
+      },
+      "source": {
+        "kind": "reel",
+        "label": "@jmr_mobilefix (TikTok)",
+        "url": "https://www.tiktok.com/@jmr_mobilefix/video/7720201023700225300",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "power-flex-universal-series",
+      "title": "Power Flex Universal Series",
+      "issue": "part-compat",
+      "verified": false,
+      "summary": "Wholesale power / volume flex chart covering 100+ models across Redmi, Oppo, Realme, Samsung, Vivo, Motorola, Infinix, and Tecno.",
+      "models": [
+        {
+          "b": "universal",
+          "m": "power-flex",
+          "n": "Power Flex Universal Series"
+        }
+      ],
+      "steps": [
+        "Identify the phone brand and match it to the colour column in the reel.",
+        "Redmi list includes Redmi 9, Note 10 Pro, 9A, 9i, 10, 11A, 12C, 13C, and Poco C65.",
+        "Oppo list includes A9 2020, A92, A93, A37, A57, F17 Pro, F11, F11 Pro, A16, and A38.",
+        "Realme list includes 7, 8, 9, C25, C55, C53, 7i, 12x, Narzo 20, and Narzo 30A. Samsung list includes A10, A14, F22, F42, M12, and A41.",
+        "Also listed: Vivo Y28/Y27/Y97/Y33s/Y22/Y16/Y19, Motorola G31/G71/G24, Infinix Hot 10i/10s/11/11s/12i/30/Smart 9, Tecno Spark 7 Pro/10 Pro/20, Camon 16/17/20, and Pova 3.",
+        "Fit the matching power flex and confirm power and volume keys before closing the phone."
+      ],
+      "traps": [
+        "Power flex and volume flex are easy to mix up. Match the connector and button positions."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [],
+      "video": {
+        "src": "videos/power-flex-universal-series.mp4",
+        "poster": "videos/power-flex-universal-series.jpg",
+        "duration": "15s"
+      },
+      "source": {
+        "kind": "reel",
+        "label": "@jmr_mobilefix (TikTok)",
+        "url": "https://www.tiktok.com/@jmr_mobilefix/video/7722708815723924743",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "universal-sim-trays-compatible-models",
+      "title": "5 Universal SIM Trays — Compatible Models",
+      "issue": "part-compat",
+      "verified": false,
+      "summary": "Five universal SIM tray families shown in the reel, including Vivo Y18 / Y19 and Realme C11 / C30 groups.",
+      "models": [
+        {
+          "b": "universal",
+          "m": "sim-trays",
+          "n": "Universal SIM Trays"
+        }
+      ],
+      "steps": [
+        "Compare the broken tray with the five universal tray shapes in the reel.",
+        "One group is headed by Vivo Y18 and also lists Vivo Y03, Y18i, Y28s, and Y18e.",
+        "Other trays in the reel are labelled universal Realme C11, universal Realme C30, and universal Vivo Y19.",
+        "Check tray length, pin hole, and dual vs triple slot before fitting."
+      ],
+      "traps": [
+        "A tray that slides in can still sit proud or miss the eject pin. Test the eject tool before returning the phone."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [],
+      "video": {
+        "src": "videos/universal-sim-trays-compatible-models.mp4",
+        "poster": "videos/universal-sim-trays-compatible-models.jpg",
+        "duration": "39s"
+      },
+      "source": {
+        "kind": "reel",
+        "label": "@jmr_mobilefix (TikTok)",
+        "url": "https://www.tiktok.com/@jmr_mobilefix/video/7721259200906595604",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "mobile-phones-capacitors-and-ic-name",
+      "title": "Mobile Phones — Capacitors & IC Names",
+      "issue": "part-compat",
+      "verified": false,
+      "summary": "Board reference chart: capacitor types, common phone ICs, and motherboard parts such as resistors, diodes, coils, and filters.",
+      "models": [
+        {
+          "b": "universal",
+          "m": "capacitors-ics",
+          "n": "Capacitors and IC Names"
+        }
+      ],
+      "steps": [
+        "Use the chart to name the part before probing: ceramic MLCC, tantalum, electrolytic, polymer, decoupling, coupling, filter, bypass, bulk, high-voltage, RF, and timing capacitors.",
+        "IC names on the chart include CPU, RAM, ROM/UFS, PMIC, charging, USB, network, RF, PA, Wi-Fi, Bluetooth, audio, touch, display, backlight, camera, flash, SIM, memory, NFC, gyro, accelerometer, compass, fingerprint, sensor, clock, logic, ESD, MIPI, and booster.",
+        "Motherboard parts named: resistor, diode, Zener, LED, inductor/coil, ferrite bead, crystal, fuse, transistor, MOSFET, connector, EMI filter, ESD protection, and jumper.",
+        "After identifying the part, open the matching component or solution card in this gallery."
+      ],
+      "traps": [
+        "Do not lift a part just because the chart names it. Confirm the rail and diode reading first."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [],
+      "video": {
+        "src": "videos/mobile-phones-capacitors-and-ic-name.mp4",
+        "poster": "videos/mobile-phones-capacitors-and-ic-name.jpg",
+        "duration": "15s"
+      },
+      "source": {
+        "kind": "reel",
+        "label": "@jmr_mobilefix (TikTok)",
+        "url": "https://www.tiktok.com/@jmr_mobilefix/video/7718812079947402516",
+        "date": "2026-12-25"
+      }
+    }
+  ]
+}

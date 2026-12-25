@@ -3,7 +3,7 @@
    - Brand JSON: network-first with a short timeout fallback to cache.
    - Photos: cache-first.
    - Explicit "Save for offline" writes to "hwfg-saved", never evicted. */
-var VERSION = "hwfg-v1";
+var VERSION = "hwfg-v2";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";
@@ -105,7 +105,11 @@ self.addEventListener("fetch", function (e) {
     return;
   }
 
-  if (path.indexOf("/photos/") !== -1) {
+  /* MP4s stay on the network so the first PWA load stays small and
+     the browser can range-request / stream. Posters cache like photos. */
+  if (path.indexOf("/videos/") !== -1 && /\.mp4$/i.test(path)) return;
+
+  if (path.indexOf("/photos/") !== -1 || (path.indexOf("/videos/") !== -1 && /\.(jpe?g|webp|png)$/i.test(path))) {
     e.respondWith(
       caches.match(e.request).then(function (hit) {
         if (hit) return hit;

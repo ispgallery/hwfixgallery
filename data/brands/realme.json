@@ -1,0 +1,37 @@
+{
+  "brand": {
+    "id": "realme",
+    "name": "Realme",
+    "models": [
+      {
+        "id": "realme-11",
+        "name": "Realme 11",
+        "codes": [
+          "RMX3636"
+        ],
+        "issues": [
+          "no-display",
+          "part-compat"
+        ],
+        "solutions": [
+          "mobile-display-folder-models"
+        ]
+      },
+      {
+        "id": "realme-3",
+        "name": "Realme 3",
+        "codes": [
+          "RMX1821"
+        ],
+        "issues": [
+          "no-display",
+          "part-compat"
+        ],
+        "solutions": [
+          "mobile-display-folder-models"
+        ]
+      }
+    ]
+  },
+  "solutions": []
+}

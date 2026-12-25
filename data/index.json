@@ -4,39 +4,145 @@
     {
       "id": "samsung",
       "name": "Samsung",
-      "models": 4,
-      "solutions": 6
+      "models": 5,
+      "solutions": 8
     },
     {
       "id": "redmi",
       "name": "Redmi",
-      "models": 3,
-      "solutions": 4
+      "models": 4,
+      "solutions": 5
     },
     {
       "id": "apple",
       "name": "Apple",
       "models": 3,
       "solutions": 4
+    },
+    {
+      "id": "oppo",
+      "name": "Oppo",
+      "models": 2,
+      "solutions": 1
+    },
+    {
+      "id": "realme",
+      "name": "Realme",
+      "models": 2,
+      "solutions": 0
+    },
+    {
+      "id": "tecno",
+      "name": "Tecno",
+      "models": 1,
+      "solutions": 0
+    },
+    {
+      "id": "universal",
+      "name": "Universal",
+      "models": 4,
+      "solutions": 4
     }
   ],
   "solutions": {
+    "iphone13-no-display": "apple",
+    "iphone13-camera": "apple",
+    "iphone13mini-panel": "apple",
+    "iphone12-charge": "apple",
+    "oppo-a18-universal-combo-list": "oppo",
+    "note11-fake-charging": "redmi",
+    "note11-wifi": "redmi",
+    "note11s-no-display": "redmi",
+    "redmi9-touch": "redmi",
+    "redmi-note-9-logo-restart": "redmi",
     "a12-no-backlight-l3201": "samsung",
     "a12-not-charging-subboard": "samsung",
     "a12-dead-vbat": "samsung",
     "a13-no-backlight-donor": "samsung",
     "a32-no-display": "samsung",
     "a51-no-mic": "samsung",
-    "note11-fake-charging": "redmi",
-    "note11-wifi": "redmi",
-    "note11s-no-display": "redmi",
-    "redmi9-touch": "redmi",
-    "iphone13-no-display": "apple",
-    "iphone13-camera": "apple",
-    "iphone13mini-panel": "apple",
-    "iphone12-charge": "apple"
+    "samsung-a12-no-service": "samsung",
+    "samsung-a53-5g-charging-error": "samsung",
+    "mobile-display-folder-models": "universal",
+    "power-flex-universal-series": "universal",
+    "universal-sim-trays-compatible-models": "universal",
+    "mobile-phones-capacitors-and-ic-name": "universal"
   },
-  "issues": 9,
-  "compat": 6,
+  "videos": [
+    {
+      "id": "redmi-note-9-logo-restart",
+      "title": "Redmi Note 9 — Logo Restart Problem",
+      "poster": "videos/redmi-note-9-logo-restart.jpg",
+      "duration": "27s",
+      "issue": "logo-restart",
+      "brand": "redmi",
+      "href": "#/solution/redmi-note-9-logo-restart"
+    },
+    {
+      "id": "samsung-a12-no-service",
+      "title": "Samsung A12 — No Service Fix",
+      "poster": "videos/samsung-a12-no-service.jpg",
+      "duration": "23s",
+      "issue": "no-service",
+      "brand": "samsung",
+      "href": "#/solution/samsung-a12-no-service"
+    },
+    {
+      "id": "samsung-a53-5g-charging-error",
+      "title": "Samsung A53 5G — Charging Error Solutions",
+      "poster": "videos/samsung-a53-5g-charging-error.jpg",
+      "duration": "19s",
+      "issue": "not-charging",
+      "brand": "samsung",
+      "href": "#/solution/samsung-a53-5g-charging-error"
+    },
+    {
+      "id": "oppo-a18-universal-combo-list",
+      "title": "Oppo A18 — Universal Combo List",
+      "poster": "videos/oppo-a18-universal-combo-list.jpg",
+      "duration": "15s",
+      "issue": "part-compat",
+      "brand": "oppo",
+      "href": "#/solution/oppo-a18-universal-combo-list"
+    },
+    {
+      "id": "mobile-display-folder-models",
+      "title": "Mobile Display Folder Models (Oppo F19 Pro, Realme 11, Realme 3, Tecno Pop 9)",
+      "poster": "videos/mobile-display-folder-models.jpg",
+      "duration": "15s",
+      "issue": "part-compat",
+      "brand": "universal",
+      "href": "#/solution/mobile-display-folder-models"
+    },
+    {
+      "id": "power-flex-universal-series",
+      "title": "Power Flex Universal Series",
+      "poster": "videos/power-flex-universal-series.jpg",
+      "duration": "15s",
+      "issue": "part-compat",
+      "brand": "universal",
+      "href": "#/solution/power-flex-universal-series"
+    },
+    {
+      "id": "universal-sim-trays-compatible-models",
+      "title": "5 Universal SIM Trays — Compatible Models",
+      "poster": "videos/universal-sim-trays-compatible-models.jpg",
+      "duration": "39s",
+      "issue": "part-compat",
+      "brand": "universal",
+      "href": "#/solution/universal-sim-trays-compatible-models"
+    },
+    {
+      "id": "mobile-phones-capacitors-and-ic-name",
+      "title": "Mobile Phones — Capacitors & IC Names",
+      "poster": "videos/mobile-phones-capacitors-and-ic-name.jpg",
+      "duration": "15s",
+      "issue": "part-compat",
+      "brand": "universal",
+      "href": "#/solution/mobile-phones-capacitors-and-ic-name"
+    }
+  ],
+  "issues": 12,
+  "compat": 7,
   "components": 8
 }

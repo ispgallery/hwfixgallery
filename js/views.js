@@ -56,6 +56,29 @@ export function favChipsHtml() {
   }).join("") + "</div>";
 }
 
+export function videoFixesHtml() {
+  var vids = state.VIDEOS || [];
+  if (!vids.length) return "";
+  return '<div class="sec"><h2>Video Fixes</h2><span class="aside">' + vids.length + '</span></div><div class="vgrid">' +
+    vids.map(function (v) {
+      return '<a class="vcard" href="' + esc(v.href || hashFor("solution", v.id)) + '">' +
+        '<span class="vthumb"><img src="' + esc(v.poster) + '" alt="" width="180" height="320" loading="lazy" decoding="async">' +
+        (v.duration ? '<span class="vdur">' + esc(v.duration) + "</span>" : "") + "</span>" +
+        '<span class="vbody"><b>' + esc(v.title) + '</b><span class="badge reel">' + esc(issueName(v.issue) || "Reel") + "</span></span></a>";
+    }).join("") + "</div>";
+}
+export function renderVideos() {
+  setTitle("Video Fixes");
+  view.innerHTML = headHtml([{ label: "Home", href: "#/" }, { label: "Video Fixes" }], "Video Fixes", "Watch the repair reels on this page. Community / Reel cards.") +
+    videoFixesHtml();
+}
+export function videoStageHtml(s) {
+  var v = s.video || {};
+  return '<div class="vstage"><video class="vplayer" controls playsinline preload="metadata" poster="' + esc(v.poster || "") + '" aria-label="' + esc(s.title) + '">' +
+    '<source src="' + esc(v.src || "") + '" type="video/mp4"></video>' +
+    (v.duration ? '<p class="vcap">' + esc(v.duration) + " · plays in the gallery</p>" : "") + "</div>";
+}
+
 export function renderHome() {
   setTitle("");
   var html = noticeHtml() + '<section class="hero"><h1>Every hardware fix, on the bench.</h1>' +
@@ -70,6 +93,7 @@ export function renderHome() {
         return '<a class="chip" href="' + esc(x.href || "#/") + '">' + esc(x.n) + (x.meta ? "<small>" + esc(x.meta) + "</small>" : "") + "</a>";
       }).join("") + "</div>";
   }
+  html += videoFixesHtml();
   html += '<div class="sec"><h2>Quick browse</h2></div><div class="quick">' +
     '<a class="qtile" href="#/issue/no-backlight">' + ic(I.wrench) + "<b>Issues</b><span>" + plural(state.ISSUES.length, "symptom") + "</span></a>" +
     '<a class="qtile" href="#/compat">' + ic(I.layers) + "<b>Part Compatibility</b><span>" + plural((state.COMPAT.groups || []).length, "group") + "</span></a>" +
@@ -411,6 +435,7 @@ export function renderSolution(s) {
     }).join("") + "</div>"
   });
   if (s.summary) html += '<p class="sub" style="margin-bottom:16px">' + esc(s.summary) + "</p>";
+  if (s.video && s.video.src) html += videoStageHtml(s);
   if ((s.photos || []).length) {
     html += stageHtml(s.photos.map(function (p) { return { p: p, title: p.caption || s.title }; }));
   }

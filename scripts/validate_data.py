@@ -80,7 +80,16 @@ def main():
                 problems.append(f"{sid}: missing verified")
             if not s.get("steps"):
                 problems.append(f"{sid}: missing steps")
-            for photo in s.get("photos") or []:
+            video = s.get("video") or {}
+            photos = s.get("photos") or []
+            if not photos and not video.get("src"):
+                problems.append(f"{sid}: needs photos or a video")
+            if video:
+                for key in ("src", "poster"):
+                    path_v = video.get(key) or ""
+                    if not path_v or not os.path.isfile(os.path.join(ROOT, path_v)):
+                        problems.append(f"{sid}: missing video.{key} {path_v}")
+            for photo in photos:
                 src = photo.get("src") or ""
                 if not src or not os.path.isfile(os.path.join(ROOT, src)):
                     problems.append(f"{sid}: missing photo {src}")
@@ -147,6 +156,16 @@ def main():
     for cid in comp_ids:
         if ("component", cid) not in search_ids:
             problems.append(f"search.json missing component {cid}")
+    for sid, s in solutions.items():
+        if s.get("video") and ("solution", sid) not in search_ids:
+            problems.append(f"search.json missing video solution {sid}")
+    for v in index.get("videos") or []:
+        if v.get("id") not in solutions:
+            problems.append(f"index.videos unknown solution {v.get('id')}")
+        for key in ("poster",):
+            p = v.get(key) or ""
+            if p and not os.path.isfile(os.path.join(ROOT, p)):
+                problems.append(f"index.videos missing {key} {p}")
 
     print(f"models: {len(models)}")
     print(f"solutions: {len(solutions)}")

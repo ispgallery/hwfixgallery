@@ -22,7 +22,7 @@
         });
         if (!parts.length || parts[0] === "404.html") return;
         var top = parts[0];
-        if (top === "issue" || top === "compat" || top === "components" || top === "solution") {
+        if (top === "issue" || top === "compat" || top === "components" || top === "solution" || top === "videos") {
           location.replace("/#/" + parts.join("/"));
           return;
         }

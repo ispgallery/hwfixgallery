@@ -13,6 +13,7 @@ export const state = {
   COMP_BY: {},
   SOLUTIONS: {},
   SOLUTION_BRAND: {},
+  VIDEOS: [],
   MODELS: {},
   TOTAL_MODELS: 0,
   ALL_ITEMS: [],

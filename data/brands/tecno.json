@@ -1,0 +1,23 @@
+{
+  "brand": {
+    "id": "tecno",
+    "name": "Tecno",
+    "models": [
+      {
+        "id": "pop-9",
+        "name": "Tecno Pop 9",
+        "codes": [
+          "BG6"
+        ],
+        "issues": [
+          "no-display",
+          "part-compat"
+        ],
+        "solutions": [
+          "mobile-display-folder-models"
+        ]
+      }
+    ]
+  },
+  "solutions": []
+}

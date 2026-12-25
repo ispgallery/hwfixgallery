@@ -15,12 +15,15 @@
           "no-backlight",
           "not-charging",
           "dead-short",
-          "touch"
+          "touch",
+          "no-service",
+          "network"
         ],
         "solutions": [
           "a12-no-backlight-l3201",
           "a12-not-charging-subboard",
-          "a12-dead-vbat"
+          "a12-dead-vbat",
+          "samsung-a12-no-service"
         ]
       },
       {
@@ -64,6 +67,20 @@
         ],
         "solutions": [
           "a51-no-mic"
+        ]
+      },
+      {
+        "id": "galaxy-a53-5g",
+        "name": "Galaxy A53 5G",
+        "codes": [
+          "SM-A536B",
+          "SM-A536E"
+        ],
+        "issues": [
+          "not-charging"
+        ],
+        "solutions": [
+          "samsung-a53-5g-charging-error"
         ]
       }
     ]
@@ -326,6 +343,81 @@
         "label": "TikTok reel (starter example)",
         "url": "https://www.tiktok.com/@example/video/0000000000000000002",
         "date": "2026-07-09"
+      }
+    },
+    {
+      "id": "samsung-a12-no-service",
+      "title": "Samsung A12 — No Service Fix",
+      "issue": "no-service",
+      "verified": false,
+      "summary": "A12 still has no service after a WTR or sub-board change. The reel restores a jumper around the MTK MT6177WV RF IC.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12"
+        }
+      ],
+      "steps": [
+        "Confirm the phone still shows no service after the WTR / sub-board work.",
+        "Find the MTK MT6177WV (2044-BCAH) RF IC on the board.",
+        "Restore the jumper from the black resistor point to the second IC point shown in the reel.",
+        "Reassemble and check that the network returns."
+      ],
+      "traps": [
+        "Do not keep swapping the sub-board if the RF jumper is open.",
+        "Match the jumper points on the MT6177WV area; a shorted jumper can kill the PA."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [],
+      "video": {
+        "src": "videos/samsung-a12-no-service.mp4",
+        "poster": "videos/samsung-a12-no-service.jpg",
+        "duration": "23s"
+      },
+      "source": {
+        "kind": "reel",
+        "label": "@jmr_mobilefix (TikTok)",
+        "url": "https://www.tiktok.com/@jmr_mobilefix/video/7723147455612669191",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "id": "samsung-a53-5g-charging-error",
+      "title": "Samsung A53 5G — Charging Error Solutions",
+      "issue": "not-charging",
+      "verified": false,
+      "summary": "A53 5G charging-error reel: remove the marked SMD next to the SIM tray / USB-C sub-board.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a53-5g",
+          "n": "Galaxy A53 5G"
+        }
+      ],
+      "steps": [
+        "Confirm the charging-error warning on the A53 5G.",
+        "Open the phone and locate the USB-C / SIM sub-board.",
+        "Remove the small SMD component circled beside the SIM reader, as marked in the reel.",
+        "Reassemble and retest charging with a known-good cable."
+      ],
+      "traps": [
+        "Remove only the marked component. Nearby USB and SIM pads are easy to lift."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [],
+      "video": {
+        "src": "videos/samsung-a53-5g-charging-error.mp4",
+        "poster": "videos/samsung-a53-5g-charging-error.jpg",
+        "duration": "19s"
+      },
+      "source": {
+        "kind": "reel",
+        "label": "@jmr_mobilefix (TikTok)",
+        "url": "https://www.tiktok.com/@jmr_mobilefix/video/7722461396897647892",
+        "date": "2026-12-25"
       }
     }
   ]

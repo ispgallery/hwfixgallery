@@ -88,6 +88,39 @@
         "wlan"
       ],
       "summary": "Wi-Fi or Bluetooth will not enable or stay connected."
+    },
+    {
+      "id": "logo-restart",
+      "name": "Logo Restart / Bootloop",
+      "aliases": [
+        "bootloop",
+        "logo restart",
+        "restart logo",
+        "note 9 logo"
+      ],
+      "summary": "Phone reboots on the logo and never reaches the home screen."
+    },
+    {
+      "id": "no-service",
+      "name": "No Service",
+      "aliases": [
+        "no network",
+        "no signal",
+        "no service"
+      ],
+      "summary": "No cellular service after a drop, water, or a previous board job."
+    },
+    {
+      "id": "part-compat",
+      "name": "Part Compatibility",
+      "aliases": [
+        "universal combo",
+        "universal lcd",
+        "sim tray",
+        "power flex",
+        "display folder"
+      ],
+      "summary": "Universal or cross-model spare-part compatibility lists."
     }
   ]
 }

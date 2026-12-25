@@ -29,6 +29,13 @@ export function brandUrls(brandId, d) {
       seen[p.src] = 1;
       urls.push(p.src);
     });
+    if (s.video) {
+      [s.video.src, s.video.poster].forEach(function (u) {
+        if (!u || seen[u]) return;
+        seen[u] = 1;
+        urls.push(u);
+      });
+    }
   });
   return urls;
 }

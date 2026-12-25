@@ -5,6 +5,7 @@ import { hashFor, esc, normCode } from "./util.js";
 export function applyCore(idx, issues, compat, components) {
   state.CATALOG = (idx && idx.brands) || [];
   state.SOLUTION_BRAND = (idx && idx.solutions) || {};
+  state.VIDEOS = (idx && idx.videos) || [];
   state.TOTAL_MODELS = 0;
   state.CATALOG.forEach(function (b) { state.TOTAL_MODELS += b.models || 0; });
   state.ISSUES = (issues && issues.issues) || [];

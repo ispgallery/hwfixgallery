@@ -23,6 +23,7 @@ const root = path.join(__dirname, "..");
     ["Galaxy A12 LCD", "compat", "lcd-a12-a13"],
     ["L3201", "component", "l3201-a12"],
     ["4.7", "component", "l3201-a12"],
+    ["Oppo A18", "model", "oppo/a18"],
   ];
   let fail = 0;
   for (const [q, kind, id] of cases) {
@@ -39,6 +40,25 @@ const root = path.join(__dirname, "..");
   console.log((typoOk ? "PASS" : "FAIL") + "  Galxy A12 typo -> " +
     typo.slice(0, 3).map(h => h.e.n).join(", "));
   if (!typoOk) fail++;
+
+  const videoQueries = [
+    ["A12 no service", "samsung-a12-no-service"],
+    ["Note 9 logo restart", "redmi-note-9-logo-restart"],
+    ["PQA2 F5", "redmi-note-9-logo-restart"],
+    ["A53 charging", "samsung-a53-5g-charging-error"],
+    ["Oppo A18 combo", "oppo-a18-universal-combo-list"],
+    ["power flex", "power-flex-universal-series"],
+    ["sim tray", "universal-sim-trays-compatible-models"],
+    ["Tecno Pop 9", "mobile-display-folder-models"],
+    ["capacitors", "mobile-phones-capacitors-and-ic-name"],
+  ];
+  for (const [q, id] of videoQueries) {
+    const hits = searchItems(q);
+    const ok = hits.some(h => h.e.kind === "solution" && h.e.id === id);
+    console.log((ok ? "PASS" : "FAIL") + "  " + q + " -> " +
+      hits.slice(0, 3).map(h => h.e.kind + ":" + h.e.id).join(", "));
+    if (!ok) fail++;
+  }
 
   const typoIssue = searchItems("backligt");
   const issueOk = typoIssue.some(h => h.e.kind === "issue" && h.e.id === "no-backlight");

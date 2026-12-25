@@ -9,7 +9,7 @@ import {
 import { prepItem, searchItems, hrefFor } from "./search.js";
 import {
   view, renderHome, renderBrand, renderModel, renderBrandError, renderIssueIndex,
-  renderIssue, renderCompat, renderComponents, renderComponent, renderSolution,
+  renderIssue, renderCompat, renderComponents, renderComponent, renderSolution, renderVideos,
   wakeSync, toggleWake
 } from "./views.js";
 import { openLightbox, closeLightbox, setStage } from "./lightbox.js";
@@ -107,6 +107,7 @@ export function route() {
     loadAllBrands(function () { renderIssue(issue); });
     return;
   }
+  if (parts[0] === "videos") return renderVideos();
   if (parts[0] === "compat") {
     var ok = renderCompat(parts[1] || "");
     if (ok === false) {
@@ -164,6 +165,13 @@ export function route() {
   brand = findBrand(brand.id);
   if (parts.length === 2) return renderBrand(brand);
   var model = findModel(brand, parts[2]);
+  if (model) {
+    var missing = (model.solutions || []).some(function (id) { return !state.SOLUTIONS[id]; });
+    if (missing) {
+      loadAllBrands(function () { renderModel(findBrand(brand.id), findModel(findBrand(brand.id), model.id)); });
+      return;
+    }
+  }
   if (!model) {
     state.routeNotice = "We couldn’t find ‘" + parts[2] + "’ — showing " + brand.name;
     replaceHash("#/b/" + brand.id);

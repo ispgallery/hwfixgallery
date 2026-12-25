@@ -39,6 +39,7 @@ node scripts/test_search.js
 | `data/components.json` | Board components: kind, value, package, rail, diode-mode notes, symptoms, models, donor boards. |
 | `data/brands/<brand>.json` | One brand's models (name, codes, issue ids, solution ids) and that brand's solution cards. Loaded when the brand, one of its models, or one of its solutions is opened. |
 | `data/search.json` | Unified search index: models, codes, issues, compatible parts, components, and solutions. |
+| `videos/` | Browser-safe H.264 MP4 reels and poster JPEGs. Not in the service-worker precache. |
 
 Photos live in `photos/`. Starter files are SVG board diagrams. Real
 bench or reel photos can be JPEG/WebP/PNG; point `solutions[].photos[].src`
@@ -46,7 +47,8 @@ at the file.
 
 ## Hash routes
 
-- `#/` — home, unified search, quick browse, recents, favourites
+- `#/` — home, unified search, Video Fixes, quick browse, recents, favourites
+- `#/videos` — all in-gallery repair reels
 - `#/b/<brand>` and `#/b/<brand>/<model>` — brand and model
 - `#/issue` and `#/issue/<issue-id>` — issue index and solutions
 - `#/compat` and `#/compat/<part-type>` — compatibility explorer
@@ -85,6 +87,7 @@ matching hash route.
   "components": ["l3201-a12"],
   "donors": [{ "b": "samsung", "m": "galaxy-a13", "n": "Galaxy A13", "note": "Same coil" }],
   "photos": [{ "src": "photos/a12-l3201.svg", "caption": "L3201", "source": "Bench" }],
+  "video": { "src": "videos/redmi-note-9-logo-restart.mp4", "poster": "videos/redmi-note-9-logo-restart.jpg", "duration": "27s" },
   "source": {
     "kind": "reel",
     "label": "TikTok reel",
@@ -95,8 +98,10 @@ matching hash route.
 ```
 
 `verified: true` shows the Verified badge. `verified: false` shows
-Community / Reel. Keep `index.json` `solutions` and `data/search.json` in
-sync, or regenerate search from the brand files.
+Community / Reel. `photos` may be empty when `video` is present. The
+solution page plays `video.src` in a native `<video>` player. Keep
+`index.json` `solutions`, `index.json` `videos`, and `data/search.json`
+in sync.
 
 ### Compatibility group
 

@@ -47,8 +47,8 @@ at the file.
 
 ## Hash routes
 
-- `#/` — home, unified search, Video Fixes, quick browse, recents, favourites
-- `#/videos` — all in-gallery repair reels
+- `#/` — home, unified search, Video Fixes with brand folders, quick browse, recents, favourites
+- `#/videos` — all in-gallery repair reels, filterable by phone brand
 - `#/b/<brand>` and `#/b/<brand>/<model>` — brand and model
 - `#/issue` and `#/issue/<issue-id>` — issue index and solutions
 - `#/compat` and `#/compat/<part-type>` — compatibility explorer

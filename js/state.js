@@ -20,6 +20,7 @@ export const state = {
   listFilter: "all",
   issueFilter: "",
   brandFilter: "",
+  videoBrandFilter: "",
   modelFilters: {},
   stage: { items: [], index: 0 },
   saveRun: null,

@@ -56,21 +56,91 @@ export function favChipsHtml() {
   }).join("") + "</div>";
 }
 
+export function videoBrandId(v) {
+  return (v && (v.brand || state.SOLUTION_BRAND[v.id])) || "";
+}
+export function videoBrandLabel(id) {
+  var b = findBrand(id);
+  if (b && b.name) return b.name;
+  if (!id) return "Other";
+  return id.charAt(0).toUpperCase() + id.slice(1);
+}
+export function videoBrandFolders(vids) {
+  var counts = {};
+  (vids || []).forEach(function (v) {
+    var id = videoBrandId(v);
+    if (!id) return;
+    counts[id] = (counts[id] || 0) + 1;
+  });
+  var seen = {};
+  var folders = [];
+  (state.CATALOG || []).forEach(function (b) {
+    if (!counts[b.id]) return;
+    folders.push({ id: b.id, name: b.name || videoBrandLabel(b.id), count: counts[b.id] });
+    seen[b.id] = 1;
+  });
+  Object.keys(counts).forEach(function (id) {
+    if (seen[id]) return;
+    folders.push({ id: id, name: videoBrandLabel(id), count: counts[id] });
+  });
+  return folders;
+}
 export function videoFixesHtml() {
   var vids = state.VIDEOS || [];
   if (!vids.length) return "";
-  return '<div class="sec"><h2>Video Fixes</h2><span class="aside">' + vids.length + '</span></div><div class="vgrid">' +
+  var filter = state.videoBrandFilter || "";
+  var folders = videoBrandFolders(vids);
+  var shown = filter ? vids.filter(function (v) { return videoBrandId(v) === filter; }).length : vids.length;
+  var html = '<div class="sec" id="videoFixes"><h2>Video Fixes</h2><span class="aside" id="videoCount">' + shown + "</span></div>";
+  html += '<div class="chips vfolders" role="group" aria-label="Filter videos by brand">';
+  html += '<button type="button" class="chip" data-video-brand="" aria-pressed="' + (!filter ? "true" : "false") + '">All (' + vids.length + ")</button>";
+  html += folders.map(function (f) {
+    return '<button type="button" class="chip" data-video-brand="' + esc(f.id) + '" aria-pressed="' + (filter === f.id ? "true" : "false") + '">' +
+      esc(f.name) + " (" + f.count + ")</button>";
+  }).join("");
+  html += '</div><div class="vgrid" id="videoGrid">' +
     vids.map(function (v) {
-      return '<a class="vcard" href="' + esc(v.href || hashFor("solution", v.id)) + '">' +
+      var brand = videoBrandId(v);
+      var hide = filter && brand !== filter;
+      return '<a class="vcard" href="' + esc(v.href || hashFor("solution", v.id)) + '" data-brand="' + esc(brand) + '"' + (hide ? " hidden" : "") + ">" +
         '<span class="vthumb"><img src="' + esc(v.poster) + '" alt="" width="180" height="320" loading="lazy" decoding="async">' +
         (v.duration ? '<span class="vdur">' + esc(v.duration) + "</span>" : "") + "</span>" +
         '<span class="vbody"><b>' + esc(v.title) + '</b><span class="badge reel">' + esc(issueName(v.issue) || "Reel") + "</span></span></a>";
     }).join("") + "</div>";
+  return html;
+}
+export function applyVideoBrandFilter() {
+  var filter = state.videoBrandFilter || "";
+  var cards = view.querySelectorAll("#videoGrid .vcard");
+  if (!cards.length) return;
+  var vis = 0;
+  cards.forEach(function (c) {
+    var ok = !filter || c.getAttribute("data-brand") === filter;
+    c.hidden = !ok;
+    if (ok) vis++;
+  });
+  var count = document.getElementById("videoCount");
+  if (count) count.textContent = String(vis);
+  view.querySelectorAll("[data-video-brand]").forEach(function (x) {
+    x.setAttribute("aria-pressed", (x.getAttribute("data-video-brand") || "") === filter ? "true" : "false");
+  });
+}
+export function mountVideoBrandFilter() {
+  var root = view.querySelector(".vfolders");
+  if (!root) return;
+  root.querySelectorAll("[data-video-brand]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      state.videoBrandFilter = b.getAttribute("data-video-brand") || "";
+      applyVideoBrandFilter();
+    });
+  });
+  applyVideoBrandFilter();
 }
 export function renderVideos() {
   setTitle("Video Fixes");
   view.innerHTML = headHtml([{ label: "Home", href: "#/" }, { label: "Video Fixes" }], "Video Fixes", "Watch the repair reels on this page. Community / Reel cards.") +
     videoFixesHtml();
+  mountVideoBrandFilter();
 }
 export function videoStageHtml(s) {
   var v = s.video || {};
@@ -85,6 +155,7 @@ export function renderHome() {
     '<p>Search <span id="modelTotal">' + state.TOTAL_MODELS.toLocaleString("en-US") + "</span> starter models, issues, compatible parts, and board components. Works offline after the first visit.</p>" +
     '<div class="hero-search" id="heroSearch"></div>' +
     '<p class="starter">Starter catalogue for layout and search. Replace the JSON under data/ with verified bench notes.</p></section>';
+  html += videoFixesHtml();
   html += favChipsHtml();
   var recents = getRecents();
   if (recents.length) {
@@ -93,7 +164,6 @@ export function renderHome() {
         return '<a class="chip" href="' + esc(x.href || "#/") + '">' + esc(x.n) + (x.meta ? "<small>" + esc(x.meta) + "</small>" : "") + "</a>";
       }).join("") + "</div>";
   }
-  html += videoFixesHtml();
   html += '<div class="sec"><h2>Quick browse</h2></div><div class="quick">' +
     '<a class="qtile" href="#/issue/no-backlight">' + ic(I.wrench) + "<b>Issues</b><span>" + plural(state.ISSUES.length, "symptom") + "</span></a>" +
     '<a class="qtile" href="#/compat">' + ic(I.layers) + "<b>Part Compatibility</b><span>" + plural((state.COMPAT.groups || []).length, "group") + "</span></a>" +
@@ -111,6 +181,7 @@ export function renderHome() {
     }).join("") + "</div>";
   view.innerHTML = html;
   hooks.placeSearch(true);
+  mountVideoBrandFilter();
 }
 
 export function renderBrandError(brand) {

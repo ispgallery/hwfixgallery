@@ -3,7 +3,7 @@
    - Brand JSON: network-first with a short timeout fallback to cache.
    - Photos: cache-first.
    - Explicit "Save for offline" writes to "hwfg-saved", never evicted. */
-var VERSION = "hwfg-v2";
+var VERSION = "hwfg-v3";
 var CORE = VERSION + "-core";
 var DATA = VERSION + "-data";
 var PHOTOS = VERSION + "-photos";

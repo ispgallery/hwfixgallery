@@ -1,0 +1,211 @@
+{
+  "brand": {
+    "id": "apple",
+    "name": "Apple",
+    "models": [
+      {
+        "id": "iphone-13",
+        "name": "iPhone 13",
+        "codes": [
+          "A2633",
+          "A2482",
+          "A2631"
+        ],
+        "issues": [
+          "no-display",
+          "camera",
+          "network"
+        ],
+        "solutions": [
+          "iphone13-no-display",
+          "iphone13-camera"
+        ]
+      },
+      {
+        "id": "iphone-13-mini",
+        "name": "iPhone 13 mini",
+        "codes": [
+          "A2628",
+          "A2481"
+        ],
+        "issues": [
+          "no-display"
+        ],
+        "solutions": [
+          "iphone13mini-panel"
+        ]
+      },
+      {
+        "id": "iphone-12",
+        "name": "iPhone 12",
+        "codes": [
+          "A2403",
+          "A2172"
+        ],
+        "issues": [
+          "not-charging"
+        ],
+        "solutions": [
+          "iphone12-charge"
+        ]
+      }
+    ]
+  },
+  "solutions": [
+    {
+      "id": "iphone13-no-display",
+      "title": "iPhone 13 no display — display power rail",
+      "issue": "no-display",
+      "verified": true,
+      "summary": "Boot chime, no image. Display rail missing after a drop.",
+      "models": [
+        {
+          "b": "apple",
+          "m": "iphone-13",
+          "n": "iPhone 13"
+        }
+      ],
+      "steps": [
+        "Confirm the phone boots.",
+        "Measure the display power rail against a known-good board.",
+        "Repair the rail before swapping another OLED."
+      ],
+      "traps": [
+        "A paired OLED from another phone can stay black even when rails are good."
+      ],
+      "components": [
+        "u-bl-iphone13"
+      ],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/iphone13-display.svg",
+          "caption": "Display connector and rail",
+          "source": "Starter diagram"
+        },
+        {
+          "src": "photos/iphone13-pmu.svg",
+          "caption": "Display PMU area",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "bench",
+        "label": "Starter bench note",
+        "url": "",
+        "date": "2026-10-05"
+      }
+    },
+    {
+      "id": "iphone13-camera",
+      "title": "iPhone 13 rear camera black — connector latch",
+      "issue": "camera",
+      "verified": false,
+      "summary": "Camera app opens to a black preview after a housing swap.",
+      "models": [
+        {
+          "b": "apple",
+          "m": "iphone-13",
+          "n": "iPhone 13"
+        }
+      ],
+      "steps": [
+        "Reseat the rear camera connectors.",
+        "Check the latch.",
+        "Test both wide and ultra-wide."
+      ],
+      "traps": [
+        "Do not mix 13 and 13 mini camera modules."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/iphone13-camera.svg",
+          "caption": "Rear camera connectors",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "reel",
+        "label": "TikTok reel (starter example)",
+        "url": "https://www.tiktok.com/@example/video/0000000000000000005",
+        "date": "2026-09-28"
+      }
+    },
+    {
+      "id": "iphone13mini-panel",
+      "title": "iPhone 13 mini blank after 13 panel swap",
+      "issue": "no-display",
+      "verified": true,
+      "summary": "iPhone 13 OLED was fitted to a 13 mini. Panels are not compatible.",
+      "models": [
+        {
+          "b": "apple",
+          "m": "iphone-13-mini",
+          "n": "iPhone 13 mini"
+        }
+      ],
+      "steps": [
+        "Remove the mismatched panel.",
+        "Fit a 13 mini OLED.",
+        "Transfer or restore pairing as required."
+      ],
+      "traps": [
+        "13 and 13 mini OLEDs are not drop-in parts."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/iphone13mini-panel.svg",
+          "caption": "13 mini panel outline",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "bench",
+        "label": "Starter bench note",
+        "url": "",
+        "date": "2026-05-12"
+      }
+    },
+    {
+      "id": "iphone12-charge",
+      "title": "iPhone 12 not charging — Lightning port debris",
+      "issue": "not-charging",
+      "verified": false,
+      "summary": "No charge until the Lightning port is cleaned.",
+      "models": [
+        {
+          "b": "apple",
+          "m": "iphone-12",
+          "n": "iPhone 12"
+        }
+      ],
+      "steps": [
+        "Inspect the port under magnification.",
+        "Clean packed lint.",
+        "Retest with a known-good cable."
+      ],
+      "traps": [
+        "A bent pin can look like a Tristar fault."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [
+        {
+          "src": "photos/iphone12-port.svg",
+          "caption": "Lightning port",
+          "source": "Starter diagram"
+        }
+      ],
+      "source": {
+        "kind": "reel",
+        "label": "TikTok reel (starter example)",
+        "url": "https://www.tiktok.com/@example/video/0000000000000000006",
+        "date": "2026-04-03"
+      }
+    }
+  ]
+}

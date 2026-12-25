@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+    <title>Not found - HW Fix Gallery</title>
+    <script>
+      /* GitHub Pages serves this file for unknown paths. The gallery is a
+         hash-routed SPA, so translate a path URL into its hash route:
+           /samsung                 -> /#/b/samsung
+           /samsung/galaxy-a12      -> /#/b/samsung/galaxy-a12
+           /issue/no-backlight      -> /#/issue/no-backlight
+           /compat/lcd              -> /#/compat/lcd
+           /components/l3201-a12    -> /#/components/l3201-a12
+           /solution/a12-backlight  -> /#/solution/a12-backlight
+         Anything else goes home. */
+      (function () {
+        var parts = location.pathname.split("/").filter(Boolean).map(function (p) {
+          try { return decodeURIComponent(p); } catch (e) { return p; }
+        });
+        if (!parts.length || parts[0] === "404.html") return;
+        var top = parts[0];
+        if (top === "issue" || top === "compat" || top === "components" || top === "solution" || top === "videos") {
+          location.replace("/#/" + parts.join("/"));
+          return;
+        }
+        if (top === "b") {
+          location.replace("/#/" + parts.join("/"));
+          return;
+        }
+        location.replace("/#/b/" + parts.join("/"));
+      })();
+    </script>
+    <style>
+      body { background: #000; color: #f4f4f4; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; display: flex; min-height: 100vh; align-items: center; justify-content: center; text-align: center; }
+      a { color: #4fe34e; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Page not found</h1>
+      <p>Taking you to the gallery… if nothing happens, <a href="/#/">go to the home page</a>.</p>
+    </main>
+  </body>
+</html>

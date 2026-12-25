@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "id": "oppo",
+    "name": "Oppo",
+    "models": [
+      {
+        "id": "a18",
+        "name": "Oppo A18",
+        "codes": [
+          "CPH2591"
+        ],
+        "issues": [
+          "no-display",
+          "part-compat"
+        ],
+        "solutions": [
+          "oppo-a18-universal-combo-list"
+        ]
+      },
+      {
+        "id": "f19-pro",
+        "name": "Oppo F19 Pro",
+        "codes": [
+          "CPH2285"
+        ],
+        "issues": [
+          "no-display",
+          "part-compat"
+        ],
+        "solutions": [
+          "mobile-display-folder-models"
+        ]
+      }
+    ]
+  },
+  "solutions": [
+    {
+      "id": "oppo-a18-universal-combo-list",
+      "title": "Oppo A18 — Universal Combo List",
+      "issue": "part-compat",
+      "verified": false,
+      "summary": "Universal LCD combo list headed by Oppo A18, with the compatible Oppo / OnePlus models shown in the reel.",
+      "models": [
+        {
+          "b": "oppo",
+          "m": "a18",
+          "n": "Oppo A18"
+        }
+      ],
+      "steps": [
+        "Use the Oppo A18 combo as the master panel in this list.",
+        "Compatible models named in the reel include Oppo A18, A38, A59 5G, A57 5G, A57s, A57e, A77, A77s, K10 5G, A17, A17k, A57 2020, A58 5G, A78 5G, OnePlus Nord N20 SE, A58x 5G, A56s 5G, and A57e.",
+        "A second group in the reel lists Oppo A2x 5G, A3x, A1x 5G, A2m 5G, OnePlus Nord N300 5G, Oppo A77 5G, A78 5G, Realme C35, and Realme Narzo 50A Prime.",
+        "Confirm the FPC key and frame before bonding a combo from this list."
+      ],
+      "traps": [
+        "A matching outline is not enough — check the connector and touch IC before fitting."
+      ],
+      "components": [],
+      "donors": [],
+      "photos": [],
+      "video": {
+        "src": "videos/oppo-a18-universal-combo-list.mp4",
+        "poster": "videos/oppo-a18-universal-combo-list.jpg",
+        "duration": "15s"
+      },
+      "source": {
+        "kind": "reel",
+        "label": "@jmr_mobilefix (TikTok)",
+        "url": "https://www.tiktok.com/@jmr_mobilefix/video/7723090282660547860",
+        "date": "2026-12-25"
+      }
+    }
+  ]
+}

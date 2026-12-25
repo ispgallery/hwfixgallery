@@ -1,0 +1,1024 @@
+{
+  "items": [
+    {
+      "t": "model",
+      "id": "apple/iphone-13",
+      "n": "iPhone 13",
+      "bn": "Apple",
+      "b": "apple",
+      "m": "iphone-13",
+      "c": [
+        "A2633",
+        "A2482",
+        "A2631"
+      ],
+      "href": "#/b/apple/iphone-13",
+      "meta": "Apple"
+    },
+    {
+      "t": "model",
+      "id": "apple/iphone-13-mini",
+      "n": "iPhone 13 mini",
+      "bn": "Apple",
+      "b": "apple",
+      "m": "iphone-13-mini",
+      "c": [
+        "A2628",
+        "A2481"
+      ],
+      "href": "#/b/apple/iphone-13-mini",
+      "meta": "Apple"
+    },
+    {
+      "t": "model",
+      "id": "apple/iphone-12",
+      "n": "iPhone 12",
+      "bn": "Apple",
+      "b": "apple",
+      "m": "iphone-12",
+      "c": [
+        "A2403",
+        "A2172"
+      ],
+      "href": "#/b/apple/iphone-12",
+      "meta": "Apple"
+    },
+    {
+      "t": "solution",
+      "id": "iphone13-no-display",
+      "n": "iPhone 13 no display — display power rail",
+      "b": "apple",
+      "a": [
+        "Boot chime, no image. Display rail missing after a drop.",
+        "no-display"
+      ],
+      "href": "#/solution/iphone13-no-display",
+      "meta": "no-display"
+    },
+    {
+      "t": "solution",
+      "id": "iphone13-camera",
+      "n": "iPhone 13 rear camera black — connector latch",
+      "b": "apple",
+      "a": [
+        "Camera app opens to a black preview after a housing swap.",
+        "camera"
+      ],
+      "href": "#/solution/iphone13-camera",
+      "meta": "camera"
+    },
+    {
+      "t": "solution",
+      "id": "iphone13mini-panel",
+      "n": "iPhone 13 mini blank after 13 panel swap",
+      "b": "apple",
+      "a": [
+        "iPhone 13 OLED was fitted to a 13 mini. Panels are not compatible.",
+        "no-display"
+      ],
+      "href": "#/solution/iphone13mini-panel",
+      "meta": "no-display"
+    },
+    {
+      "t": "solution",
+      "id": "iphone12-charge",
+      "n": "iPhone 12 not charging — Lightning port debris",
+      "b": "apple",
+      "a": [
+        "No charge until the Lightning port is cleaned.",
+        "not-charging"
+      ],
+      "href": "#/solution/iphone12-charge",
+      "meta": "not-charging"
+    },
+    {
+      "t": "model",
+      "id": "oppo/a18",
+      "n": "Oppo A18",
+      "bn": "Oppo",
+      "b": "oppo",
+      "m": "a18",
+      "c": [
+        "CPH2591"
+      ],
+      "href": "#/b/oppo/a18",
+      "meta": "Oppo"
+    },
+    {
+      "t": "model",
+      "id": "oppo/f19-pro",
+      "n": "Oppo F19 Pro",
+      "bn": "Oppo",
+      "b": "oppo",
+      "m": "f19-pro",
+      "c": [
+        "CPH2285"
+      ],
+      "href": "#/b/oppo/f19-pro",
+      "meta": "Oppo"
+    },
+    {
+      "t": "solution",
+      "id": "oppo-a18-universal-combo-list",
+      "n": "Oppo A18 — Universal Combo List",
+      "b": "oppo",
+      "a": [
+        "Universal LCD combo list headed by Oppo A18, with the compatible Oppo / OnePlus models shown in the reel.",
+        "part-compat",
+        "Oppo A18 — Universal Combo List",
+        "oppo a18 universal combo list",
+        "video fix",
+        "tiktok",
+        "Oppo A18",
+        "Oppo A18 combo",
+        "universal combo",
+        "CPH2591",
+        "LCD combo"
+      ],
+      "href": "#/solution/oppo-a18-universal-combo-list",
+      "meta": "Video · part-compat"
+    },
+    {
+      "t": "model",
+      "id": "realme/realme-11",
+      "n": "Realme 11",
+      "bn": "Realme",
+      "b": "realme",
+      "m": "realme-11",
+      "c": [
+        "RMX3636"
+      ],
+      "href": "#/b/realme/realme-11",
+      "meta": "Realme"
+    },
+    {
+      "t": "model",
+      "id": "realme/realme-3",
+      "n": "Realme 3",
+      "bn": "Realme",
+      "b": "realme",
+      "m": "realme-3",
+      "c": [
+        "RMX1821"
+      ],
+      "href": "#/b/realme/realme-3",
+      "meta": "Realme"
+    },
+    {
+      "t": "model",
+      "id": "redmi/redmi-note-11",
+      "n": "Redmi Note 11",
+      "bn": "Redmi",
+      "b": "redmi",
+      "m": "redmi-note-11",
+      "c": [
+        "2201117TY",
+        "2201117TG"
+      ],
+      "href": "#/b/redmi/redmi-note-11",
+      "meta": "Redmi"
+    },
+    {
+      "t": "model",
+      "id": "redmi/redmi-note-11s",
+      "n": "Redmi Note 11S",
+      "bn": "Redmi",
+      "b": "redmi",
+      "m": "redmi-note-11s",
+      "c": [
+        "2201117SG"
+      ],
+      "href": "#/b/redmi/redmi-note-11s",
+      "meta": "Redmi"
+    },
+    {
+      "t": "model",
+      "id": "redmi/redmi-9",
+      "n": "Redmi 9",
+      "bn": "Redmi",
+      "b": "redmi",
+      "m": "redmi-9",
+      "c": [
+        "M2004J19G"
+      ],
+      "href": "#/b/redmi/redmi-9",
+      "meta": "Redmi"
+    },
+    {
+      "t": "model",
+      "id": "redmi/redmi-note-9",
+      "n": "Redmi Note 9",
+      "bn": "Redmi",
+      "b": "redmi",
+      "m": "redmi-note-9",
+      "c": [
+        "M2003J15SG",
+        "merlin"
+      ],
+      "href": "#/b/redmi/redmi-note-9",
+      "meta": "Redmi"
+    },
+    {
+      "t": "solution",
+      "id": "note11-fake-charging",
+      "n": "Redmi Note 11 fake charging — charger IC",
+      "b": "redmi",
+      "a": [
+        "Charging icon shows, battery percentage falls, charger IC runs warm.",
+        "not-charging"
+      ],
+      "href": "#/solution/note11-fake-charging",
+      "meta": "not-charging"
+    },
+    {
+      "t": "solution",
+      "id": "note11-wifi",
+      "n": "Redmi Note 11 Wi-Fi greyed out — PA capacitor",
+      "b": "redmi",
+      "a": [
+        "Wi-Fi toggle will not stay on. Bluetooth still works.",
+        "wifi-bt"
+      ],
+      "href": "#/solution/note11-wifi",
+      "meta": "wifi-bt"
+    },
+    {
+      "t": "solution",
+      "id": "note11s-no-display",
+      "n": "Redmi Note 11S no display — panel adaptation",
+      "b": "redmi",
+      "a": [
+        "After a panel swap from Note 11 the screen stays black.",
+        "no-display"
+      ],
+      "href": "#/solution/note11s-no-display",
+      "meta": "no-display"
+    },
+    {
+      "t": "solution",
+      "id": "redmi9-touch",
+      "n": "Redmi 9 ghost touch — digitizer ground",
+      "b": "redmi",
+      "a": [
+        "Ghost taps after a frame bend. Digitizer ground tab was lifted.",
+        "touch"
+      ],
+      "href": "#/solution/redmi9-touch",
+      "meta": "touch"
+    },
+    {
+      "t": "solution",
+      "id": "redmi-note-9-logo-restart",
+      "n": "Redmi Note 9 — Logo Restart Problem",
+      "b": "redmi",
+      "a": [
+        "Note 9 stuck on the logo. The reel says it is not CPU or eMMC: remove one SMD beside the 4G PA IC PQA2 F5.",
+        "logo-restart",
+        "Redmi Note 9 — Logo Restart Problem",
+        "redmi note 9 logo restart",
+        "video fix",
+        "tiktok",
+        "Note 9 logo restart",
+        "Redmi Note 9",
+        "PQA2 F5",
+        "4G PA",
+        "logo restart",
+        "bootloop",
+        "merlin",
+        "M2003J15SG"
+      ],
+      "href": "#/solution/redmi-note-9-logo-restart",
+      "meta": "Video · logo-restart"
+    },
+    {
+      "t": "model",
+      "id": "samsung/galaxy-a12",
+      "n": "Galaxy A12",
+      "bn": "Samsung",
+      "b": "samsung",
+      "m": "galaxy-a12",
+      "c": [
+        "SM-A125F",
+        "SM-A125M",
+        "SM-A127F"
+      ],
+      "href": "#/b/samsung/galaxy-a12",
+      "meta": "Samsung"
+    },
+    {
+      "t": "model",
+      "id": "samsung/galaxy-a13",
+      "n": "Galaxy A13",
+      "bn": "Samsung",
+      "b": "samsung",
+      "m": "galaxy-a13",
+      "c": [
+        "SM-A135F",
+        "SM-A135M"
+      ],
+      "href": "#/b/samsung/galaxy-a13",
+      "meta": "Samsung"
+    },
+    {
+      "t": "model",
+      "id": "samsung/galaxy-a32",
+      "n": "Galaxy A32",
+      "bn": "Samsung",
+      "b": "samsung",
+      "m": "galaxy-a32",
+      "c": [
+        "SM-A325F"
+      ],
+      "href": "#/b/samsung/galaxy-a32",
+      "meta": "Samsung"
+    },
+    {
+      "t": "model",
+      "id": "samsung/galaxy-a51",
+      "n": "Galaxy A51",
+      "bn": "Samsung",
+      "b": "samsung",
+      "m": "galaxy-a51",
+      "c": [
+        "SM-A515F"
+      ],
+      "href": "#/b/samsung/galaxy-a51",
+      "meta": "Samsung"
+    },
+    {
+      "t": "model",
+      "id": "samsung/galaxy-a53-5g",
+      "n": "Galaxy A53 5G",
+      "bn": "Samsung",
+      "b": "samsung",
+      "m": "galaxy-a53-5g",
+      "c": [
+        "SM-A536B",
+        "SM-A536E"
+      ],
+      "href": "#/b/samsung/galaxy-a53-5g",
+      "meta": "Samsung"
+    },
+    {
+      "t": "solution",
+      "id": "a12-no-backlight-l3201",
+      "n": "Galaxy A12 no backlight — replace L3201",
+      "b": "samsung",
+      "a": [
+        "Panel image is visible with a torch. Boost coil L3201 is open.",
+        "no-backlight"
+      ],
+      "href": "#/solution/a12-no-backlight-l3201",
+      "meta": "no-backlight"
+    },
+    {
+      "t": "solution",
+      "id": "a12-not-charging-subboard",
+      "n": "Galaxy A12 not charging — USB-C sub-board",
+      "b": "samsung",
+      "a": [
+        "No charge current. Sub-board flex is torn at the hinge.",
+        "not-charging"
+      ],
+      "href": "#/solution/a12-not-charging-subboard",
+      "meta": "not-charging"
+    },
+    {
+      "t": "solution",
+      "id": "a12-dead-vbat",
+      "n": "Galaxy A12 dead — shorted VBAT capacitor",
+      "b": "samsung",
+      "a": [
+        "PSU shows high current as soon as VBAT is applied.",
+        "dead-short"
+      ],
+      "href": "#/solution/a12-dead-vbat",
+      "meta": "dead-short"
+    },
+    {
+      "t": "solution",
+      "id": "a13-no-backlight-donor",
+      "n": "Galaxy A13 no backlight — donor L3201 from A12",
+      "b": "samsung",
+      "a": [
+        "Same open-coil pattern as A12 on the starter notes.",
+        "no-backlight"
+      ],
+      "href": "#/solution/a13-no-backlight-donor",
+      "meta": "no-backlight"
+    },
+    {
+      "t": "solution",
+      "id": "a32-no-display",
+      "n": "Galaxy A32 no display — reseat the LCD FPC",
+      "b": "samsung",
+      "a": [
+        "Blank panel after a drop. FPC latch was open.",
+        "no-display"
+      ],
+      "href": "#/solution/a32-no-display",
+      "meta": "no-display"
+    },
+    {
+      "t": "solution",
+      "id": "a51-no-mic",
+      "n": "Galaxy A51 no mic — sub-board mic mesh",
+      "b": "samsung",
+      "a": [
+        "Caller cannot hear audio. Mic mesh packed with debris.",
+        "audio-mic"
+      ],
+      "href": "#/solution/a51-no-mic",
+      "meta": "audio-mic"
+    },
+    {
+      "t": "solution",
+      "id": "samsung-a12-no-service",
+      "n": "Samsung A12 — No Service Fix",
+      "b": "samsung",
+      "a": [
+        "A12 still has no service after a WTR or sub-board change. The reel restores a jumper around the MTK MT6177WV RF IC.",
+        "no-service",
+        "Samsung A12 — No Service Fix",
+        "samsung a12 no service",
+        "video fix",
+        "tiktok",
+        "A12 no service",
+        "Samsung A12",
+        "SM-A125F",
+        "MT6177WV",
+        "no service",
+        "no network"
+      ],
+      "href": "#/solution/samsung-a12-no-service",
+      "meta": "Video · no-service"
+    },
+    {
+      "t": "solution",
+      "id": "samsung-a53-5g-charging-error",
+      "n": "Samsung A53 5G — Charging Error Solutions",
+      "b": "samsung",
+      "a": [
+        "A53 5G charging-error reel: remove the marked SMD next to the SIM tray / USB-C sub-board.",
+        "not-charging",
+        "Samsung A53 5G — Charging Error Solutions",
+        "samsung a53 5g charging error",
+        "video fix",
+        "tiktok",
+        "A53 charging",
+        "Samsung A53 5G",
+        "SM-A536B",
+        "SM-A536E",
+        "charging error"
+      ],
+      "href": "#/solution/samsung-a53-5g-charging-error",
+      "meta": "Video · not-charging"
+    },
+    {
+      "t": "model",
+      "id": "tecno/pop-9",
+      "n": "Tecno Pop 9",
+      "bn": "Tecno",
+      "b": "tecno",
+      "m": "pop-9",
+      "c": [
+        "BG6"
+      ],
+      "href": "#/b/tecno/pop-9",
+      "meta": "Tecno"
+    },
+    {
+      "t": "model",
+      "id": "universal/display-folder",
+      "n": "Display Folder Models",
+      "bn": "Universal",
+      "b": "universal",
+      "m": "display-folder",
+      "c": [],
+      "href": "#/b/universal/display-folder",
+      "meta": "Universal"
+    },
+    {
+      "t": "model",
+      "id": "universal/power-flex",
+      "n": "Power Flex Universal Series",
+      "bn": "Universal",
+      "b": "universal",
+      "m": "power-flex",
+      "c": [],
+      "href": "#/b/universal/power-flex",
+      "meta": "Universal"
+    },
+    {
+      "t": "model",
+      "id": "universal/sim-trays",
+      "n": "Universal SIM Trays",
+      "bn": "Universal",
+      "b": "universal",
+      "m": "sim-trays",
+      "c": [],
+      "href": "#/b/universal/sim-trays",
+      "meta": "Universal"
+    },
+    {
+      "t": "model",
+      "id": "universal/capacitors-ics",
+      "n": "Capacitors and IC Names",
+      "bn": "Universal",
+      "b": "universal",
+      "m": "capacitors-ics",
+      "c": [],
+      "href": "#/b/universal/capacitors-ics",
+      "meta": "Universal"
+    },
+    {
+      "t": "solution",
+      "id": "mobile-display-folder-models",
+      "n": "Mobile Display Folder Models (Oppo F19 Pro, Realme 11, Realme 3, Tecno Pop 9)",
+      "b": "universal",
+      "a": [
+        "Universal display-folder chart: Oppo F19 Pro (28 models), Realme 11 (18), Realme 3 (26), Tecno Pop 9 (32).",
+        "part-compat",
+        "Mobile Display Folder Models (Oppo F19 Pro, Realme 11, Realme 3, Tecno Pop 9)",
+        "mobile display folder models",
+        "video fix",
+        "tiktok",
+        "Oppo F19 Pro",
+        "Realme 11",
+        "Realme 3",
+        "Tecno Pop 9",
+        "display folder",
+        "universal LCD"
+      ],
+      "href": "#/solution/mobile-display-folder-models",
+      "meta": "Video · part-compat"
+    },
+    {
+      "t": "solution",
+      "id": "power-flex-universal-series",
+      "n": "Power Flex Universal Series",
+      "b": "universal",
+      "a": [
+        "Wholesale power / volume flex chart covering 100+ models across Redmi, Oppo, Realme, Samsung, Vivo, Motorola, Infinix, and Tecno.",
+        "part-compat",
+        "Power Flex Universal Series",
+        "power flex universal series",
+        "video fix",
+        "tiktok",
+        "power flex",
+        "universal power flex",
+        "power button flex",
+        "volume flex"
+      ],
+      "href": "#/solution/power-flex-universal-series",
+      "meta": "Video · part-compat"
+    },
+    {
+      "t": "solution",
+      "id": "universal-sim-trays-compatible-models",
+      "n": "5 Universal SIM Trays — Compatible Models",
+      "b": "universal",
+      "a": [
+        "Five universal SIM tray families shown in the reel, including Vivo Y18 / Y19 and Realme C11 / C30 groups.",
+        "part-compat",
+        "5 Universal SIM Trays — Compatible Models",
+        "universal sim trays compatible models",
+        "video fix",
+        "tiktok",
+        "sim tray",
+        "universal sim tray",
+        "compatible sim trays",
+        "Vivo Y18",
+        "Realme C11",
+        "Realme C30",
+        "Vivo Y19"
+      ],
+      "href": "#/solution/universal-sim-trays-compatible-models",
+      "meta": "Video · part-compat"
+    },
+    {
+      "t": "solution",
+      "id": "mobile-phones-capacitors-and-ic-name",
+      "n": "Mobile Phones — Capacitors & IC Names",
+      "b": "universal",
+      "a": [
+        "Board reference chart: capacitor types, common phone ICs, and motherboard parts such as resistors, diodes, coils, and filters.",
+        "part-compat",
+        "Mobile Phones — Capacitors & IC Names",
+        "mobile phones capacitors and ic name",
+        "video fix",
+        "tiktok",
+        "capacitors",
+        "IC name",
+        "board components",
+        "SMD identification",
+        "capacitor"
+      ],
+      "href": "#/solution/mobile-phones-capacitors-and-ic-name",
+      "meta": "Video · part-compat"
+    },
+    {
+      "t": "issue",
+      "id": "no-backlight",
+      "n": "No Backlight",
+      "a": [
+        "backlight",
+        "no light",
+        "dark screen lit"
+      ],
+      "href": "#/issue/no-backlight",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "no-display",
+      "n": "No Display / LCD",
+      "a": [
+        "no lcd",
+        "blank display",
+        "black screen"
+      ],
+      "href": "#/issue/no-display",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "not-charging",
+      "n": "Not Charging / Fake Charging",
+      "a": [
+        "fake charging",
+        "no charge",
+        "charging ic"
+      ],
+      "href": "#/issue/not-charging",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "dead-short",
+      "n": "Dead / Short",
+      "a": [
+        "dead phone",
+        "short",
+        "no power"
+      ],
+      "href": "#/issue/dead-short",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "touch",
+      "n": "Touch",
+      "a": [
+        "touchscreen",
+        "digitizer",
+        "ghost touch"
+      ],
+      "href": "#/issue/touch",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "audio-mic",
+      "n": "Audio / Mic",
+      "a": [
+        "no sound",
+        "mic",
+        "earpiece"
+      ],
+      "href": "#/issue/audio-mic",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "network",
+      "n": "Network / Baseband",
+      "a": [
+        "no service",
+        "baseband",
+        "imei"
+      ],
+      "href": "#/issue/network",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "camera",
+      "n": "Camera",
+      "a": [
+        "camera fail",
+        "rear camera"
+      ],
+      "href": "#/issue/camera",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "wifi-bt",
+      "n": "Wi-Fi / BT",
+      "a": [
+        "wifi",
+        "bluetooth",
+        "wlan"
+      ],
+      "href": "#/issue/wifi-bt",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "logo-restart",
+      "n": "Logo Restart / Bootloop",
+      "a": [
+        "bootloop",
+        "logo restart",
+        "restart logo",
+        "note 9 logo"
+      ],
+      "href": "#/issue/logo-restart",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "no-service",
+      "n": "No Service",
+      "a": [
+        "no network",
+        "no signal",
+        "no service"
+      ],
+      "href": "#/issue/no-service",
+      "meta": "Issue"
+    },
+    {
+      "t": "issue",
+      "id": "part-compat",
+      "n": "Part Compatibility",
+      "a": [
+        "universal combo",
+        "universal lcd",
+        "sim tray",
+        "power flex",
+        "display folder"
+      ],
+      "href": "#/issue/part-compat",
+      "meta": "Issue"
+    },
+    {
+      "t": "compat",
+      "id": "lcd-a12-a13",
+      "n": "Galaxy A12 / A13 6.5\" TFT",
+      "pt": "lcd",
+      "a": [
+        "6.5 inch TFT LCD + touch assembly",
+        "A12 SM-A125F and A13 SM-A135F panels drop in for each other on the starter notes. Confirm the connector key and frame clips before bonding.",
+        "lcd",
+        "lcd compatibility"
+      ],
+      "models": [
+        "Galaxy A12",
+        "Galaxy A13"
+      ],
+      "c": [
+        "SM-A125F",
+        "SM-A125M",
+        "SM-A135F"
+      ],
+      "href": "#/compat/lcd",
+      "meta": "lcd"
+    },
+    {
+      "t": "compat",
+      "id": "lcd-note11",
+      "n": "Redmi Note 11 / Note 11S AMOLED",
+      "pt": "lcd",
+      "a": [
+        "6.43 inch AMOLED",
+        "Note 11 and Note 11S panels look alike. Fingerprint flex and brightness IC differ — treat as adaptation, not a blind drop-in.",
+        "lcd",
+        "lcd compatibility"
+      ],
+      "models": [
+        "Redmi Note 11",
+        "Redmi Note 11S"
+      ],
+      "c": [
+        "2201117TY",
+        "2201117SG"
+      ],
+      "href": "#/compat/lcd",
+      "meta": "lcd"
+    },
+    {
+      "t": "compat",
+      "id": "bat-a12-a13",
+      "n": "Galaxy A12 / A13 battery",
+      "pt": "battery",
+      "a": [
+        "HQ-50S / 5000 mAh class pack",
+        "Same connector and outline on the starter A12/A13 notes. Check the BMS label before swapping.",
+        "battery",
+        "battery"
+      ],
+      "models": [
+        "Galaxy A12",
+        "Galaxy A13"
+      ],
+      "c": [
+        "SM-A125F",
+        "SM-A135F"
+      ],
+      "href": "#/compat/battery",
+      "meta": "battery"
+    },
+    {
+      "t": "compat",
+      "id": "chg-a12",
+      "n": "Galaxy A12 charging sub-board",
+      "pt": "charging",
+      "a": [
+        "USB-C sub-board with mic",
+        "A12 sub-board is not a drop-in for A32. A13 needs the later flex revision.",
+        "charging",
+        "charging"
+      ],
+      "models": [
+        "Galaxy A12",
+        "Galaxy A13"
+      ],
+      "c": [
+        "SM-A125F",
+        "SM-A135F"
+      ],
+      "href": "#/compat/charging",
+      "meta": "charging"
+    },
+    {
+      "t": "compat",
+      "id": "ic-backlight-a12",
+      "n": "A12 / A13 backlight driver",
+      "pt": "ic",
+      "a": [
+        "Backlight boost driver",
+        "Same driver family on the starter A12 and A13 boards. Confirm the marking under the shield.",
+        "ic",
+        "ic"
+      ],
+      "models": [
+        "Galaxy A12",
+        "Galaxy A13"
+      ],
+      "c": [
+        "SM-A125F",
+        "SM-A135F"
+      ],
+      "href": "#/compat/ic",
+      "meta": "ic"
+    },
+    {
+      "t": "compat",
+      "id": "lcd-iphone13",
+      "n": "iPhone 13 / 13 mini OLED",
+      "pt": "lcd",
+      "a": [
+        "OLED assembly",
+        "iPhone 13 and 13 mini panels are not interchangeable. True Tone / EEPROM pairing still applies after a swap.",
+        "lcd",
+        "lcd compatibility"
+      ],
+      "models": [
+        "iPhone 13",
+        "iPhone 13 mini"
+      ],
+      "c": [
+        "A2633",
+        "A2628"
+      ],
+      "href": "#/compat/lcd",
+      "meta": "lcd"
+    },
+    {
+      "t": "compat",
+      "id": "lcd-oppo-a18-combo",
+      "n": "Oppo A18 universal LCD combo",
+      "pt": "lcd",
+      "a": [
+        "Universal combo headed by Oppo A18",
+        "Reel list: Oppo A18, A38, A59 5G, A57 5G, A57s, A77, A77s, K10 5G, A17, A17k, A57 2020, A58 5G, A78 5G, OnePlus Nord N20 SE, A58x 5G, A56s 5G, A57e. Confirm FPC before bonding.",
+        "lcd",
+        "lcd compatibility"
+      ],
+      "models": [
+        "Oppo A18"
+      ],
+      "c": [
+        "CPH2591"
+      ],
+      "href": "#/compat/lcd",
+      "meta": "lcd"
+    },
+    {
+      "t": "component",
+      "id": "l3201-a12",
+      "n": "L3201 backlight boost coil",
+      "a": [
+        "4.7 µH",
+        "VLED / backlight boost",
+        "coil",
+        "l3201-a12"
+      ],
+      "href": "#/components/l3201-a12",
+      "meta": "coil"
+    },
+    {
+      "t": "component",
+      "id": "d3201-a12",
+      "n": "D3201 backlight catch diode",
+      "a": [
+        "Schottky",
+        "VLED",
+        "diode",
+        "d3201-a12"
+      ],
+      "href": "#/components/d3201-a12",
+      "meta": "diode"
+    },
+    {
+      "t": "component",
+      "id": "c-vbat-a12",
+      "n": "VBAT input capacitor",
+      "a": [
+        "10 µF 10 V",
+        "VBAT",
+        "capacitor",
+        "c-vbat-a12"
+      ],
+      "href": "#/components/c-vbat-a12",
+      "meta": "capacitor"
+    },
+    {
+      "t": "component",
+      "id": "r-chg-id-a12",
+      "n": "Charge-path ID resistor",
+      "a": [
+        "10 kΩ",
+        "USB ID / CC",
+        "resistor",
+        "r-chg-id-a12"
+      ],
+      "href": "#/components/r-chg-id-a12",
+      "meta": "resistor"
+    },
+    {
+      "t": "component",
+      "id": "fl-usb-a12",
+      "n": "USB data EMI filter",
+      "a": [
+        "Common-mode filter",
+        "USB D+ / D−",
+        "filter",
+        "fl-usb-a12"
+      ],
+      "href": "#/components/fl-usb-a12",
+      "meta": "filter"
+    },
+    {
+      "t": "component",
+      "id": "u-chg-note11",
+      "n": "Note 11 charging IC",
+      "a": [
+        "BQ-class charger",
+        "VBUS / VBAT",
+        "ic",
+        "u-chg-note11"
+      ],
+      "href": "#/components/u-chg-note11",
+      "meta": "ic"
+    },
+    {
+      "t": "component",
+      "id": "u-bl-iphone13",
+      "n": "iPhone 13 display power IC",
+      "a": [
+        "Display PMU",
+        "PP_DISPLAY",
+        "ic",
+        "u-bl-iphone13"
+      ],
+      "href": "#/components/u-bl-iphone13",
+      "meta": "ic"
+    },
+    {
+      "t": "component",
+      "id": "c-wifi-note11",
+      "n": "Wi-Fi PA supply capacitor",
+      "a": [
+        "1 µF",
+        "WLAN_PA",
+        "capacitor",
+        "c-wifi-note11"
+      ],
+      "href": "#/components/c-wifi-note11",
+      "meta": "capacitor"
+    }
+  ]
+}

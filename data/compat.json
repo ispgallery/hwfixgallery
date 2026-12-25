@@ -1,0 +1,201 @@
+{
+  "types": [
+    {
+      "id": "lcd",
+      "name": "LCD / LED panels"
+    },
+    {
+      "id": "battery",
+      "name": "Batteries"
+    },
+    {
+      "id": "charging",
+      "name": "Charging boards / flexes"
+    },
+    {
+      "id": "ic",
+      "name": "ICs"
+    }
+  ],
+  "groups": [
+    {
+      "id": "lcd-a12-a13",
+      "type": "lcd",
+      "name": "Galaxy A12 / A13 6.5\" TFT",
+      "part": "6.5 inch TFT LCD + touch assembly",
+      "fit": "drop-in",
+      "notes": "A12 SM-A125F and A13 SM-A135F panels drop in for each other on the starter notes. Confirm the connector key and frame clips before bonding.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12",
+          "codes": [
+            "SM-A125F",
+            "SM-A125M"
+          ]
+        },
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "codes": [
+            "SM-A135F"
+          ],
+          "fit": "drop-in"
+        }
+      ]
+    },
+    {
+      "id": "lcd-note11",
+      "type": "lcd",
+      "name": "Redmi Note 11 / Note 11S AMOLED",
+      "part": "6.43 inch AMOLED",
+      "fit": "adaptation",
+      "notes": "Note 11 and Note 11S panels look alike. Fingerprint flex and brightness IC differ — treat as adaptation, not a blind drop-in.",
+      "models": [
+        {
+          "b": "redmi",
+          "m": "redmi-note-11",
+          "n": "Redmi Note 11",
+          "codes": [
+            "2201117TY"
+          ]
+        },
+        {
+          "b": "redmi",
+          "m": "redmi-note-11s",
+          "n": "Redmi Note 11S",
+          "codes": [
+            "2201117SG"
+          ],
+          "fit": "adaptation"
+        }
+      ]
+    },
+    {
+      "id": "bat-a12-a13",
+      "type": "battery",
+      "name": "Galaxy A12 / A13 battery",
+      "part": "HQ-50S / 5000 mAh class pack",
+      "fit": "drop-in",
+      "notes": "Same connector and outline on the starter A12/A13 notes. Check the BMS label before swapping.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12",
+          "codes": [
+            "SM-A125F"
+          ]
+        },
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "codes": [
+            "SM-A135F"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chg-a12",
+      "type": "charging",
+      "name": "Galaxy A12 charging sub-board",
+      "part": "USB-C sub-board with mic",
+      "fit": "drop-in",
+      "notes": "A12 sub-board is not a drop-in for A32. A13 needs the later flex revision.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12",
+          "codes": [
+            "SM-A125F"
+          ]
+        },
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "codes": [
+            "SM-A135F"
+          ],
+          "fit": "adaptation"
+        }
+      ]
+    },
+    {
+      "id": "ic-backlight-a12",
+      "type": "ic",
+      "name": "A12 / A13 backlight driver",
+      "part": "Backlight boost driver",
+      "fit": "drop-in",
+      "notes": "Same driver family on the starter A12 and A13 boards. Confirm the marking under the shield.",
+      "models": [
+        {
+          "b": "samsung",
+          "m": "galaxy-a12",
+          "n": "Galaxy A12",
+          "codes": [
+            "SM-A125F"
+          ]
+        },
+        {
+          "b": "samsung",
+          "m": "galaxy-a13",
+          "n": "Galaxy A13",
+          "codes": [
+            "SM-A135F"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lcd-iphone13",
+      "type": "lcd",
+      "name": "iPhone 13 / 13 mini OLED",
+      "part": "OLED assembly",
+      "fit": "adaptation",
+      "notes": "iPhone 13 and 13 mini panels are not interchangeable. True Tone / EEPROM pairing still applies after a swap.",
+      "models": [
+        {
+          "b": "apple",
+          "m": "iphone-13",
+          "n": "iPhone 13",
+          "codes": [
+            "A2633"
+          ]
+        },
+        {
+          "b": "apple",
+          "m": "iphone-13-mini",
+          "n": "iPhone 13 mini",
+          "codes": [
+            "A2628"
+          ],
+          "fit": "not compatible"
+        }
+      ]
+    },
+    {
+      "id": "lcd-oppo-a18-combo",
+      "type": "lcd",
+      "name": "Oppo A18 universal LCD combo",
+      "part": "Universal combo headed by Oppo A18",
+      "fit": "adaptation",
+      "notes": "Reel list: Oppo A18, A38, A59 5G, A57 5G, A57s, A77, A77s, K10 5G, A17, A17k, A57 2020, A58 5G, A78 5G, OnePlus Nord N20 SE, A58x 5G, A56s 5G, A57e. Confirm FPC before bonding.",
+      "models": [
+        {
+          "b": "oppo",
+          "m": "a18",
+          "n": "Oppo A18",
+          "codes": [
+            "CPH2591"
+          ]
+        }
+      ]
+    }
+  ]
+}
